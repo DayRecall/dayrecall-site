@@ -208,7 +208,7 @@
           "name": "How does DayRecall tell voices apart?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Turn on Mark who is speaking and read five short cards aloud, about a minute. From then on, your lines are marked Me, and everyone else in a conversation gets a number: Other 1, Other 2 and so on. Your voiceprint stays on your iPhone, and no one else’s is kept. The feature is optional and off by default."
+            "text": "Turn on Mark who is speaking and read five short cards aloud, about a minute. From then on, your lines are marked Me. In My voice you can also add up to 4 people you often talk with: ask them first, then each reads the cards aloud on your iPhone, and their lines in new recordings carry their names. Everyone else in a conversation gets a number: Other 1, Other 2 and so on. Your voiceprint and theirs stay on your iPhone, and no voiceprint is kept for anyone you haven’t added. The feature is optional and off by default."
           }
         },
         {
@@ -248,7 +248,7 @@
           "name": "Does anything leave my iPhone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "With your own API selected and sharing allowed, new transcripts are sent automatically in batches to find to-dos, even when you are not asking questions. Write it here sends the selected day’s conversations to that service for a recap, including recorded places if present and Health labels and values only if you choose to add them. Questions send the question and matching excerpts; the question may first be sent alone to help search. Audio and your voiceprint are never sent to the API. You can also share a day with an AI app. Apple Maps and backups have their own data flows, explained in the Privacy Policy."
+            "text": "With your own API selected and sharing allowed, new transcripts are sent automatically in batches to find to-dos, even when you are not asking questions. Write it here sends the selected day’s conversations to that service for a recap, including recorded places if present and Health labels and values only if you choose to add them. Questions send the question and matching excerpts; the question may first be sent alone to help search. Audio and voiceprints are never sent to the API. If you have added people you talk with, their names, and their relationship to you and your note if you set them, can go with the text. With Tell the AI who they are turned off, their lines are labelled Other A, Other B and so on instead; a name that was said aloud stays in the text. You can also share a day with an AI app; that file includes their names, relationship and note whatever the switch says. Apple Maps and backups have their own data flows, explained in the Privacy Policy."
           }
         },
         {
@@ -272,7 +272,7 @@
           "name": "How do I delete my data?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Delete a recording, with its text and to-dos, from its page, or everything with Settings › Privacy › Delete all memories. Delete my voice removes your voiceprint. Deleting the app removes what it stored on your devices; copies in earlier backups stay until those backups are replaced."
+            "text": "Delete a recording, with its text and to-dos, from its page, or all memories with Settings › Privacy › Delete all memories. Voiceprints are separate: Delete my voice removes yours and those of the people you added, and you can remove one person in My voice. Deleting the app removes what it stored on your devices; copies in earlier backups stay until those backups are replaced."
           }
         },
         {
@@ -288,7 +288,7 @@
           "name": "How does the Mac app work with iPhone and Apple Watch?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Mac can record an in-person meeting or your microphone and a selected meeting app. Automatic transcription requires a supported Mac with macOS 26 or later. Pair your own iPhone to share saved text, meeting notes, titles, task updates and device status over an encrypted local network; keep both apps open. Audio assistance is enabled separately, and iCloud sharing is optional. Mac audio is removed after its transcript is saved; failed transcription keeps audio for retry."
+            "text": "The Mac app is in development and isn’t released yet. Here is what it is being built to do. Mac can record an in-person meeting or your microphone and a selected meeting app. Automatic transcription requires a supported Mac with macOS 26 or later. Pair your own iPhone to share saved text, meeting notes, titles, task updates and device status over an encrypted local network; keep both apps open. Audio assistance is enabled separately, and iCloud sharing is optional. Mac audio is removed after its transcript is saved; failed transcription keeps audio for retry."
           }
         },
         {
@@ -320,7 +320,7 @@
           "name": "How much does DayRecall cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "DayRecall is free to download from the App Store. Try everything free for 3 days, then unlock it with one in-app purchase; the App Store shows the price for your country before you buy. Every future update is included: there is no subscription and nothing renews. If you got DayRecall before November 7, 2026 (UTC), it is already fully unlocked."
+            "text": "DayRecall is free to download from the App Store. Try everything free for 3 days, then unlock it with one in-app purchase; the App Store shows the price for your country before you buy. Every future update is included, and so is the Mac app, which is still in development: there is no second purchase for it. There is no subscription and nothing renews."
           }
         },
         {
@@ -336,7 +336,7 @@
           "name": "How do I get help?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Write to support@dayrecall.com and tell us when it happened and on which device. A log helps most: Settings › Developer options › Logs › Share log."
+            "text": "Write to support@dayrecall.com and tell us when it happened and on which device. A log helps most: Settings › Help › Logs › Share log."
           }
         }
       ]
@@ -344,8 +344,8 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/site.css?v=c1bbd42c">
-<script src="/assets/stages.js?v=cb3bb21d" defer></script>
+<link rel="stylesheet" href="/assets/site.css?v=0b51d4e0">
+<script src="/assets/stages.js?v=3f391ad7" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -450,7 +450,7 @@
               <tr>
                 <th scope="row"><span class="dev-name">Mac</span><span class="dev-tag">Optional · Beta</span></th>
                 <td data-label="Software"><span class="nw">macOS 15</span> <span class="nw">or later</span></td>
-                <td data-label="Models and notes">Automatic transcription needs a supported Mac with macOS&nbsp;26 or later. Pairs with your iPhone over an encrypted local network.</td>
+                <td data-label="Models and notes">In development, not released yet. Automatic transcription needs a supported Mac with macOS&nbsp;26 or later. Pairs with your iPhone over an encrypted local network.</td>
               </tr>
               </tbody>
             </table>
@@ -525,7 +525,7 @@
             </details>
             <details>
               <summary>How does DayRecall tell voices apart?</summary>
-              <p>Turn on <strong>Mark who is speaking</strong> and read five short cards aloud, about a minute. From then on, your lines are marked Me, and everyone else in a conversation gets a number: Other 1, Other 2 and so on. Your voiceprint stays on your iPhone, and no one else’s is kept. The feature is optional and off by default.</p>
+              <p>Turn on <strong>Mark who is speaking</strong> and read five short cards aloud, about a minute. From then on, your lines are marked Me. In <strong>My voice</strong> you can also add up to 4 people you often talk with: ask them first, then each reads the cards aloud on your iPhone, and their lines in new recordings carry their names. Everyone else in a conversation gets a number: Other 1, Other 2 and so on. Your voiceprint and theirs stay on your iPhone, and no voiceprint is kept for anyone you haven’t added. The feature is optional and off by default.</p>
             </details>
             <details>
               <summary>Can I hand a day to my own AI app?</summary>
@@ -555,7 +555,7 @@
           <div class="qa">
             <details>
               <summary>Does anything leave my iPhone?</summary>
-              <p>With your own API selected and sharing allowed, new transcripts are sent automatically in batches to find to-dos, even when you are not asking questions. Write it here sends the selected day’s conversations to that service for a recap, including recorded places if present and Health labels and values only if you choose to add them. Questions send the question and matching excerpts; the question may first be sent alone to help search. Audio and your voiceprint are never sent to the API. You can also share a day with an AI app. Apple Maps and backups have their own data flows, explained in the Privacy Policy.</p>
+              <p>With your own API selected and sharing allowed, new transcripts are sent automatically in batches to find to-dos, even when you are not asking questions. Write it here sends the selected day’s conversations to that service for a recap, including recorded places if present and Health labels and values only if you choose to add them. Questions send the question and matching excerpts; the question may first be sent alone to help search. Audio and voiceprints are never sent to the API. If you have added people you talk with, their names, and their relationship to you and your note if you set them, can go with the text. With <strong>Tell the AI who they are</strong> turned off, their lines are labelled Other A, Other B and so on instead; a name that was said aloud stays in the text. You can also share a day with an AI app; that file includes their names, relationship and note whatever the switch says. Apple Maps and backups have their own data flows, explained in the Privacy Policy.</p>
             </details>
             <details>
               <summary>Does DayRecall read my Health data?</summary>
@@ -567,7 +567,7 @@
             </details>
             <details>
               <summary>How do I delete my data?</summary>
-              <p>Delete a recording, with its text and to-dos, from its page, or everything with <strong>Settings › Privacy › Delete all memories</strong>. <strong>Delete my voice</strong> removes your voiceprint. Deleting the app removes what it stored on your devices; copies in earlier backups stay until those backups are replaced.</p>
+              <p>Delete a recording, with its text and to-dos, from its page, or all memories with <strong>Settings › Privacy › Delete all memories</strong>. Voiceprints are separate: <strong>Delete my voice</strong> removes yours and those of the people you added, and you can remove one person in <strong>My voice</strong>. Deleting the app removes what it stored on your devices; copies in earlier backups stay until those backups are replaced.</p>
             </details>
             <details>
               <summary>Do I need to tell people DayRecall is listening?</summary>
@@ -580,7 +580,7 @@
           <div class="qa">
             <details>
               <summary>How does the Mac app work with iPhone and Apple Watch?</summary>
-              <p>Mac can record an in-person meeting or your microphone and a selected meeting app. Automatic transcription requires a supported Mac with macOS 26 or later. Pair your own iPhone to share saved text, meeting notes, titles, task updates and device status over an encrypted local network; keep both apps open. Audio assistance is enabled separately, and iCloud sharing is optional. Mac audio is removed after its transcript is saved; failed transcription keeps audio for retry.</p>
+              <p>The Mac app is in development and isn’t released yet. Here is what it is being built to do. Mac can record an in-person meeting or your microphone and a selected meeting app. Automatic transcription requires a supported Mac with macOS 26 or later. Pair your own iPhone to share saved text, meeting notes, titles, task updates and device status over an encrypted local network; keep both apps open. Audio assistance is enabled separately, and iCloud sharing is optional. Mac audio is removed after its transcript is saved; failed transcription keeps audio for retry.</p>
             </details>
             <details>
               <summary>How can I back up my library?</summary>
@@ -601,7 +601,7 @@
             </details>
             <details>
               <summary>How much does DayRecall cost?</summary>
-              <p>DayRecall is free to download from the App Store. Try everything free for 3 days, then unlock it with one in-app purchase; the App Store shows the price for your country before you buy. Every future update is included: there is no subscription and nothing renews. If you got DayRecall before November 7, 2026 (UTC), it is already fully unlocked.</p>
+              <p>DayRecall is free to download from the App Store. Try everything free for 3 days, then unlock it with one in-app purchase; the App Store shows the price for your country before you buy. Every future update is included, and so is the Mac app, which is still in development: there is no second purchase for it. There is no subscription and nothing renews.</p>
             </details>
             <details>
               <summary>Is DayRecall still being worked on?</summary>
@@ -609,7 +609,7 @@
             </details>
             <details>
               <summary>How do I get help?</summary>
-              <p>Write to support@dayrecall.com and tell us when it happened and on which device. A log helps most: <strong>Settings › Developer options › Logs › Share log</strong>.</p>
+              <p>Write to support@dayrecall.com and tell us when it happened and on which device. A log helps most: <strong>Settings › Help › Logs › Share log</strong>.</p>
             </details>
           </div>
         </div>

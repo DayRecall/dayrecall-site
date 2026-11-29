@@ -415,8 +415,8 @@ def latest_link(lang, s):
     # A version still in App Store review says so instead of a day, since nobody can download it yet.
     key = 'updates_latest_review' if entry['channel'] == 'review' else 'updates_latest'
     code = lang['code'] if key in lang['own'] else 'en'
-    text = (s[key].replace('{date}', date_text(code, entry['date'], year=False))
-            .replace('{title}', s['updates'][entry['id']]['title']))
+    # Versions have no names (the user, 2026-11-29): the version label beside the line says which one it is.
+    text = re.sub(r'\s*[:：]\s*\{title\}', '', s[key]).replace('{date}', date_text(code, entry['date'], year=False))
     return (f'<a class="latest" {href(lang, "updates")}><span class="latest-ver">{version_label(entry)}</span>'
             f'<span class="latest-text">{text}</span><span class="arrow" aria-hidden="true">→</span></a>')
 
@@ -543,9 +543,8 @@ def updates_page(lang, s):
             f'        <details id="{release_anchor(entry)}"{" open" if i == 0 else ""}>\n'
             '          <summary><span class="rel-head"><span class="rel-meta">'
             f'<time datetime="{entry["date"]}">{date_text(code, entry["date"])}</time>'
-            f'<span class="rel-ver">{version_label(entry)}</span>'
             f'<span class="rel-tag">{words.get("tag") or s["updates_" + entry["channel"]]}</span></span>'
-            f'<span class="rel-title">{words["title"]}</span></span></summary>\n'
+            f'<span class="rel-title">{version_label(entry)}</span></span></summary>\n'
             f'{items}\n'
             '        </details>')
     entries = '\n'.join(entries)

@@ -56,6 +56,7 @@
   "devices_06": "Entrambi insieme</h3><p>Una sola cronologia della giornata. Ciò che entrambi hanno sentito compare una volta sola e, se l’orologio si ferma, l’iPhone può subentrare.",
   "devices_07": "Si comincia con Apple Watch e iPhone: ogni dispositivo che ascolta si aggiunge a un’unica memoria.",
   "devices_08": "Con l’iPhone lontano, l’orologio continua ad ascoltare e conserva tre clip; quando l’iPhone torna alle 11:00, le clip passano all’iPhone e compaiono come testo.",
+  "devices_09": "In sviluppo</span></h3><p>L’app per Mac è ancora in fase di sviluppo e non è ancora uscita.",
   "battery_01": "Batteria",
   "battery_02": "Ascolta tutto il giorno. Quasi non tocca la batteria.",
   "battery_03": "Una giornata lavorativa dalle 9:00 alle 18:00: le conversazioni si accendono lungo la giornata, e la batteria usata dall’ascolto arriva soltanto a circa l’8%.",
@@ -74,11 +75,11 @@
   "battery_16": "Basato su test interni di DayRecall su iPhone 17 Pro Max, ottobre 2026. Il tempo di elaborazione varia in base al modello e all’uso.",
   "voices_01": "Voci",
   "voices_02": "Riconosce la tua voce. Distingue tutti gli altri.",
-  "voices_03": "Leggi una sola volta cinque brevi schede, in circa un minuto, e tutto ciò che dici viene contrassegnato come <span class=\"tag-me\">Io</span>. Ogni altra persona nella conversazione riceve un numero proprio, <span class=\"tag-other\">Altra voce 1</span>, <span class=\"tag-other\">Altra voce 2</span> e così via, così le promesse che fai e quelle che ti vengono fatte non si confondono mai.",
+  "voices_03": "Leggi una sola volta cinque brevi schede, in circa un minuto, e tutto ciò che dici viene contrassegnato come <span class=\"tag-me\">Io</span>. Aggiungi fino a 4 persone con cui parli spesso, e le loro frasi riportano il loro nome. Ognuna delle altre persone nella conversazione riceve un numero proprio, <span class=\"tag-other\">Altra voce 1</span>, <span class=\"tag-other\">Altra voce 2</span> e così via, così le promesse che fai e quelle che ti vengono fatte non si confondono mai.",
   "voices_04": "Più voci in una stessa conversazione, ciascuna distinta",
   "voices_05": "Le cose da fare ricordano chi ha fatto la promessa",
   "voices_06": "Riconoscimento dei parlanti per un’ora di conversazione in 4,4 secondi",
-  "voices_07": "La tua impronta vocale resta sul tuo iPhone. Le altre voci non vengono mai memorizzate.",
+  "voices_07": "Le impronte vocali restano sul tuo iPhone. Quella di un’altra persona viene salvata solo se la aggiungi, dopo aver confermato che è d’accordo.",
   "voices_08": "Facoltativo e disattivato per impostazione predefinita. Velocità basata su test interni su iPhone 17 Pro Max.",
   "voices_09": "Quattro frasi di una riunione vengono ascoltate una per una e contrassegnate come Io, Altra voce 1, Altra voce 2 e Io; le tre voci si raccolgono in alto.",
   "languages_01": "Lingue",
@@ -215,7 +216,7 @@
         },
         {
           "q": "Come fa DayRecall a distinguere le voci?",
-          "a": "Attiva <strong>Segna chi sta parlando</strong> e leggi ad alta voce cinque brevi schede, per circa un minuto. Da quel momento le tue frasi sono segnate come Io, mentre ogni altra persona nella conversazione riceve un numero: Altra voce 1, Altra voce 2 e così via. La tua impronta vocale resta sul tuo iPhone e quelle degli altri non vengono conservate. La funzione è facoltativa e disattivata per impostazione predefinita."
+          "a": "Attiva <strong>Contrassegna chi parla</strong> e leggi ad alta voce cinque brevi schede, per circa un minuto. Da quel momento le tue frasi sono segnate come Io. In <strong>La mia voce</strong> puoi anche aggiungere fino a 4 persone con cui parli spesso: prima chiedi il loro consenso, poi ognuna legge ad alta voce le schede sul tuo iPhone, e le sue frasi nelle nuove registrazioni riportano il suo nome. Ognuna delle altre persone in una conversazione riceve un numero: Altra voce 1, Altra voce 2 e così via. La tua impronta vocale e le loro restano sul tuo iPhone, e non viene conservata l’impronta vocale di nessuno che tu non abbia aggiunto. La funzione è facoltativa e disattivata per impostazione predefinita."
         },
         {
           "q": "Posso affidare una giornata alla mia app di IA?",
@@ -245,7 +246,7 @@
       "items": [
         {
           "q": "Qualcosa lascia il mio iPhone?",
-          "a": "Con la tua API selezionata e la condivisione autorizzata, nuove trascrizioni vengono inviate automaticamente in lotti per trovare attività, anche quando non fai domande. Scrivilo qui invia al servizio le conversazioni della giornata selezionata per un riepilogo, inclusi luoghi registrati se presenti ed etichette e valori di Salute solo se scegli di aggiungerli. Le domande inviano la domanda e gli estratti corrispondenti; la sola domanda può essere inviata prima per aiutare la ricerca. Audio e impronta vocale non vengono mai inviati all'API. Puoi anche condividere una giornata con un'app IA. Mappe di Apple e backup hanno flussi di dati propri, spiegati nell'Informativa sulla privacy."
+          "a": "Con la tua API selezionata e la condivisione autorizzata, nuove trascrizioni vengono inviate automaticamente in lotti per trovare attività, anche quando non fai domande. Scrivilo qui invia al servizio le conversazioni della giornata selezionata per un riepilogo, inclusi luoghi registrati se presenti ed etichette e valori di Salute solo se scegli di aggiungerli. Le domande inviano la domanda e gli estratti corrispondenti; la sola domanda può essere inviata prima per aiutare la ricerca. L'audio e le impronte vocali non vengono mai inviati all'API. Se hai aggiunto persone con cui parli, i loro nomi, oltre al loro rapporto con te e alla tua nota se li hai impostati, possono essere inviati insieme al testo. Con <strong>Dì all’AI chi sono</strong> disattivato, le loro frasi sono invece indicate come Altro A, Altro B e così via; un nome pronunciato ad alta voce resta nel testo. Puoi anche condividere una giornata con un'app IA; quel file include i loro nomi, il rapporto con te e la nota, qualunque sia la posizione dell'interruttore. Mappe di Apple e backup hanno flussi di dati propri, spiegati nell'Informativa sulla privacy."
         },
         {
           "q": "DayRecall legge i miei dati di Salute?",
@@ -257,7 +258,7 @@
         },
         {
           "q": "Come elimino i miei dati?",
-          "a": "Elimina una registrazione con testo e attività dalla sua pagina oppure tutto con <strong>Impostazioni › Privacy › Elimina tutti i ricordi</strong>. <strong>Elimina la mia voce</strong> rimuove l'impronta vocale. Eliminare l'app rimuove ciò che ha salvato sui dispositivi; le copie nei backup precedenti restano finché vengono sostituiti."
+          "a": "Elimina una registrazione con testo e attività dalla sua pagina, oppure tutta la memoria con <strong>Impostazioni › Privacy › Cancella tutta la memoria</strong>. Le impronte vocali sono a parte: <strong>Elimina la mia voce</strong> rimuove la tua e quelle delle persone che hai aggiunto, e puoi rimuovere una singola persona in <strong>La mia voce</strong>. Eliminare l'app rimuove ciò che ha salvato sui dispositivi; le copie nei backup precedenti restano finché quei backup non vengono sostituiti."
         },
         {
           "q": "Devo avvisare le persone che DayRecall sta ascoltando?",
@@ -270,7 +271,7 @@
       "items": [
         {
           "q": "Come funziona l’app Mac con iPhone e Apple Watch?",
-          "a": "Il Mac può registrare una riunione in presenza oppure il microfono e un’app di riunione selezionata. La trascrizione automatica richiede un Mac supportato con macOS 26 o successivo. Abbina il tuo iPhone per condividere testi salvati, note, titoli, aggiornamenti delle attività e stato dei dispositivi su una rete locale crittografata; tieni entrambe le app aperte. L’assistenza audio si attiva separatamente e iCloud è facoltativo. L’audio del Mac viene rimosso dopo il salvataggio della trascrizione; se fallisce, viene conservato per riprovare."
+          "a": "L’app per Mac è in sviluppo e non è ancora stata pubblicata. Ecco che cosa è pensata per fare. Il Mac può registrare una riunione in presenza oppure il microfono e un’app di riunione selezionata. La trascrizione automatica richiede un Mac supportato con macOS 26 o successivo. Abbina il tuo iPhone per condividere testi salvati, note, titoli, aggiornamenti delle attività e stato dei dispositivi su una rete locale crittografata; tieni entrambe le app aperte. L’assistenza audio si attiva separatamente e iCloud è facoltativo. L’audio del Mac viene rimosso dopo il salvataggio della trascrizione; se fallisce, viene conservato per riprovare."
         },
         {
           "q": "Come posso fare il backup della libreria?",
@@ -291,7 +292,7 @@
         },
         {
           "q": "Quanto costa DayRecall?",
-          "a": "DayRecall si scarica gratis dall’App Store. Provala gratuitamente per 3 giorni, poi sbloccala con un unico acquisto in app; l’App Store mostra il prezzo del tuo Paese prima dell’acquisto. Ogni aggiornamento futuro è incluso: nessun abbonamento, nulla si rinnova. Se hai scaricato DayRecall prima del 7 novembre 2026 (UTC), è già sbloccata del tutto."
+          "a": "DayRecall si scarica gratis dall’App Store. Provala gratuitamente per 3 giorni, poi sbloccala con un unico acquisto in app; l’App Store mostra il prezzo del tuo Paese prima dell’acquisto. Ogni aggiornamento futuro è incluso, così come l’app per Mac, ancora in sviluppo: per essa non serve un secondo acquisto. Nessun abbonamento, nulla si rinnova."
         },
         {
           "q": "DayRecall è ancora in sviluppo?",
@@ -299,7 +300,7 @@
         },
         {
           "q": "Come ricevo aiuto?",
-          "a": "Scrivi a support@dayrecall.com dicendoci quando è successo e su quale dispositivo. Un registro aiuta moltissimo: <strong>Impostazioni › Opzioni sviluppatore › Log › Condividi log</strong>."
+          "a": "Scrivi a support@dayrecall.com dicendoci quando è successo e su quale dispositivo. Un registro aiuta moltissimo: <strong>Impostazioni › Aiuto › Registri › Condividi registro</strong>."
         }
       ]
     }
@@ -328,7 +329,7 @@
         "name": "Mac",
         "tag": "Facoltativo · Beta",
         "software": "<span class=\"nw\">macOS 15</span> <span class=\"nw\">o successivo</span>",
-        "details": "La trascrizione automatica richiede un Mac supportato con macOS&nbsp;26 o successivo. Si abbina al tuo iPhone tramite una rete locale crittografata."
+        "details": "In sviluppo, non ancora pubblicata. La trascrizione automatica richiede un Mac supportato con macOS&nbsp;26 o successivo. Si abbina al tuo iPhone tramite una rete locale crittografata."
       }
     ],
     "note": "Le cose da fare, i riepiloghi e le risposte usano il modello dell’iPhone, che richiede Apple Intelligence, oppure la tua API, che non lo richiede."
@@ -360,6 +361,74 @@
   "updates_latest": "Aggiornato il {date}: {title}",
   "updates_follow_text": "Pubblichiamo notizie su TikTok, X e Instagram. Per assistenza o feedback, scrivi a <a href=\"mailto:support@dayrecall.com\">support@dayrecall.com</a>: è lì che rispondiamo.",
   "updates": {
+    "1.4.6": {
+      "groups": [
+        {
+          "title": "Prova",
+          "items": [
+            "Ora la prova di 3 giorni è seguita da una giornata di chiusura: non si registra nulla di nuovo, ma puoi ancora ottenere attività e riepiloghi giornalieri di ciò che hai registrato durante la prova."
+          ]
+        },
+        {
+          "title": "Correzioni",
+          "items": [
+            "Risolto: su iOS 27, la ricerca delle attività poteva bloccarsi e lasciare in attesa le registrazioni successive.",
+            "Quando trascini per aggiornare in Oggi e Da fare, l’indicatore non continua più a girare.",
+            "Risolti alcuni problemi di visualizzazione: il pannello di condizioni e privacy, la frase in riproduzione in modalità chiara e gli orari di ascolto in Impostazioni."
+          ]
+        },
+        {
+          "title": "Miglioramenti",
+          "items": [
+            "Hai molto in attesa di traduzione? Traduci prima solo gli ultimi 3 giorni e più avanti le frasi precedenti, dalle impostazioni di traduzione.",
+            "Le attività meno recenti mostrano la data in cui sono state sentite.",
+            "Tradotti alcuni testi che comparivano sempre in inglese."
+          ]
+        }
+      ]
+    },
+    "1.4.5": {
+      "groups": [
+        {
+          "title": "Prova",
+          "items": [
+            "Puoi iniziare la prova anche prima che la trascrizione vocale o l’IA siano pronte; la pagina ti dice cosa configurare.",
+            "La prova si conta per data: hai 3 giorni, più il resto del giorno in cui inizi."
+          ]
+        },
+        {
+          "title": "Feedback",
+          "items": [
+            "Novità in Impostazioni > Aiuto: Invia feedback, per scriverci direttamente via email."
+          ]
+        },
+        {
+          "title": "Correzioni",
+          "items": [
+            "Risolto un caso in cui un’attività poteva sfuggire.",
+            "Se salti i giorni festivi, i promemoria su Apple Watch ora coprono più giorni a venire."
+          ]
+        }
+      ]
+    },
+    "1.4.4": {
+      "groups": [
+        {
+          "title": "Da fare",
+          "items": [
+            "Ora puoi modificare ed eliminare le attività: tocca la matita accanto a una di esse, oppure tienila premuta.",
+            "Le attività in Promemoria vengono modificate o eliminate di conseguenza. Gli eventi già aggiunti a Calendario non cambiano da soli."
+          ]
+        },
+        {
+          "title": "Note delle riunioni",
+          "items": [
+            "Le note delle riunioni che hai eliminato non ricompaiono più.",
+            "Dopo che modifichi ciò che è stato detto in una riunione, le vecchie note che non corrispondono più non vengono conservate."
+          ]
+        }
+      ]
+    },
     "1.4.3": {
       "title": "Gratis da scaricare: provala, poi sbloccala una volta sola",
       "lead": "La prima versione sull’App Store dalla 0.2.32, con tutto ciò che va dalla 0.2.33 alla 1.4.2 qui sotto.",
@@ -370,7 +439,6 @@
             "Gratis da scaricare. Inizia con una prova di 3 giorni di tutto, poi sblocca DayRecall con un unico acquisto. Nessun abbonamento, nessun addebito automatico.",
             "La prova inizia quando tocchi «Inizia la prova gratuita di 3 giorni» e Apple lo conferma, e dura 72 ore di seguito. Reinstallare, cambiare telefono o ripristinare gli acquisti non la fa ripartire.",
             "Un solo acquisto sblocca DayRecall su iPhone e Apple Watch.",
-            "Se hai scaricato DayRecall prima del 7 novembre (UTC), a pagamento o gratis, per te è sbloccata del tutto: niente prova, niente da pagare.",
             "Dopo la prova, le nuove registrazioni, le importazioni audio e le nuove attività di IA richiedono lo sblocco. Ciò che hai già acquisito resta tuo da vedere, cercare, esportare ed eliminare, e le registrazioni già sull’orologio continuano ad arrivare e a diventare testo."
           ]
         },

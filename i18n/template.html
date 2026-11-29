@@ -61,6 +61,7 @@
           <li><span class="dev-ico" data-icon="watch"></span><div><h3>Apple Watch <span class="best">{{devices_04}}</p></div></li>
           <li><span class="dev-ico" data-icon="phone"></span><div><h3>{{devices_05}}</p></div></li>
           <li><span class="dev-ico" data-icon="devices"></span><div><h3>{{devices_06}}</p></div></li>
+          <li><span class="dev-ico" data-icon="laptop"></span><div><h3>Mac <span class="soon">{{devices_09}}</p></div></li>
         </ul>
         <p class="vision">{{devices_07}}</p>
       </div>
@@ -145,7 +146,6 @@
           <li><span class="tick" data-icon="check"></span>{{health_04}}</li>
           <li><span class="tick" data-icon="check"></span>{{health_05}}</li>
           <li><span class="tick" data-icon="check"></span>{{health_06}}</li>
-          <li><span class="tick" data-icon="check"></span>{{health_07}}</li>
         </ul>
       </div>
       <div class="stage t-dark" data-stage="health" role="img" aria-label="{{health_09}}"></div>
@@ -157,56 +157,36 @@
       <p class="kicker">{{features_01}}</p>
       <h2>{{features_02}}</h2>
       <div class="grid">
+        <!-- The whole card opens its animation (the title's button stretches over it): no separate button. -->
         <article class="feat" data-feature="todos">
           <div class="feat-shot t-light" data-thumb="todos" aria-hidden="true"></div>
-          <span class="ico" data-icon="checkCircle"></span>
-          <h3><button type="button" class="feat-open" aria-haspopup="dialog">{{features_03}}</button></h3>
+          <div class="feat-head"><span class="ico" data-icon="checkCircle"></span><h3><button type="button" class="feat-open" aria-haspopup="dialog">{{features_03}}</button></h3></div>
           <p>{{features_04}}</p>
-          <span class="feat-watch" aria-hidden="true"><i class="play"></i>{{features_15}}</span>
         </article>
         <article class="feat" data-feature="places">
           <div class="feat-shot t-light" data-thumb="places" aria-hidden="true"></div>
-          <span class="ico" data-icon="pin"></span>
-          <h3><button type="button" class="feat-open" aria-haspopup="dialog">{{features_11}}</button></h3>
+          <div class="feat-head"><span class="ico" data-icon="pin"></span><h3><button type="button" class="feat-open" aria-haspopup="dialog">{{features_11}}</button></h3></div>
           <p>{{features_12}}</p>
-          <span class="feat-watch" aria-hidden="true"><i class="play"></i>{{features_15}}</span>
         </article>
         <article class="feat" data-feature="ask">
           <div class="feat-shot t-light" data-thumb="ask" aria-hidden="true"></div>
-          <span class="ico" data-icon="chat"></span>
-          <h3><button type="button" class="feat-open" aria-haspopup="dialog">{{features_05}}</button></h3>
+          <div class="feat-head"><span class="ico" data-icon="chat"></span><h3><button type="button" class="feat-open" aria-haspopup="dialog">{{features_05}}</button></h3></div>
           <p>{{features_06}}</p>
-          <span class="feat-watch" aria-hidden="true"><i class="play"></i>{{features_15}}</span>
         </article>
         <article class="feat" data-feature="day">
           <div class="feat-shot t-light" data-thumb="day" aria-hidden="true"></div>
-          <span class="ico" data-icon="history"></span>
-          <h3><button type="button" class="feat-open" aria-haspopup="dialog">{{features_07}}</button></h3>
+          <div class="feat-head"><span class="ico" data-icon="history"></span><h3><button type="button" class="feat-open" aria-haspopup="dialog">{{features_07}}</button></h3></div>
           <p>{{features_08}}</p>
-          <span class="feat-watch" aria-hidden="true"><i class="play"></i>{{features_15}}</span>
         </article>
         <article class="feat" data-feature="week">
           <div class="feat-shot t-light" data-thumb="week" aria-hidden="true"></div>
-          <span class="ico" data-icon="week"></span>
-          <h3><button type="button" class="feat-open" aria-haspopup="dialog">{{features_09}}</button></h3>
+          <div class="feat-head"><span class="ico" data-icon="week"></span><h3><button type="button" class="feat-open" aria-haspopup="dialog">{{features_09}}</button></h3></div>
           <p>{{features_10}}</p>
-          <span class="feat-watch" aria-hidden="true"><i class="play"></i>{{features_15}}</span>
         </article>
         <article class="feat" data-feature="handoff">
           <div class="feat-shot t-light" data-thumb="handoff" aria-hidden="true"></div>
-          <span class="ico" data-icon="share"></span>
-          <h3><button type="button" class="feat-open" aria-haspopup="dialog">{{features_13}}</button></h3>
+          <div class="feat-head"><span class="ico" data-icon="share"></span><h3><button type="button" class="feat-open" aria-haspopup="dialog">{{features_13}}</button></h3></div>
           <p>{{features_14}}</p>
-          <span class="feat-watch" aria-hidden="true"><i class="play"></i>{{features_15}}</span>
-        </article>
-        <article class="feat wide" data-feature="poster">
-          <div class="feat-shot t-light" data-thumb="poster" aria-hidden="true"></div>
-          <div class="feat-text">
-            <span class="ico" data-icon="poster"></span>
-            <h3><button type="button" class="feat-open" aria-haspopup="dialog">{{features_16}}</button></h3>
-            <p>{{features_17}}</p>
-            <span class="feat-watch" aria-hidden="true"><i class="play"></i>{{features_15}}</span>
-          </div>
         </article>
       </div>
     </div>

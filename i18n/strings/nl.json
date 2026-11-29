@@ -55,6 +55,7 @@
   "devices_06": "Beide samen</h3><p>Eén tijdlijn voor de dag. Wat beide toestellen hoorden, staat er één keer in, en als het horloge stopt, neemt je iPhone het over.",
   "devices_07": "Het begint bij Apple Watch en iPhone: elk apparaat dat luistert, voegt iets toe aan één geheugen.",
   "devices_08": "Als de iPhone niet in de buurt is, blijft het horloge luisteren en houdt drie fragmenten vast; als de iPhone om 11:00 weer terug is, gaan de fragmenten over en verschijnen ze als tekst.",
+  "devices_09": "In ontwikkeling</span></h3><p>Aan de Mac-app wordt nog gebouwd; hij is nog niet uit.",
   "battery_01": "Batterij",
   "battery_02": "Luistert de hele dag en tast de batterij nauwelijks aan.",
   "battery_03": "Een werkdag van 9:00 tot 18:00: de gesprekken lichten langs de dag op, en het batterijverbruik van het luisteren loopt op tot slechts ongeveer 8%.",
@@ -73,11 +74,11 @@
   "battery_16": "Gebaseerd op interne tests van DayRecall op iPhone 17 Pro Max, oktober 2026. De verwerkingstijd verschilt per model en gebruik.",
   "voices_01": "Stemmen",
   "voices_02": "Herkent je stem. Onderscheidt alle anderen.",
-  "voices_03": "Lees eenmalig vijf korte kaartjes voor, ongeveer een minuut, en alles wat je zegt wordt gemarkeerd als <span class=\"tag-me\">Ik</span>. Iedereen anders in het gesprek krijgt een eigen nummer, <span class=\"tag-other\">Ander 1</span>, <span class=\"tag-other\">Ander 2</span> enzovoort, zodat wat je belooft en wat anderen jou beloven nooit door elkaar raakt.",
+  "voices_03": "Lees eenmalig vijf korte kaartjes voor, ongeveer een minuut, en alles wat je zegt wordt gemarkeerd als <span class=\"tag-me\">Ik</span>. Voeg maximaal 4 mensen toe met wie je vaak praat, en bij hun regels staat hun naam. Iedereen anders in het gesprek krijgt een eigen nummer, <span class=\"tag-other\">Ander 1</span>, <span class=\"tag-other\">Ander 2</span> enzovoort, zodat wat je belooft en wat anderen jou beloven nooit door elkaar raakt.",
   "voices_04": "Meerdere sprekers in één gesprek, elk apart herkend",
   "voices_05": "Taken weten van wie de belofte was",
   "voices_06": "Sprekerherkenning voor een uur gesprek in 4,4 sec.",
-  "voices_07": "Je stemafdruk blijft op je iPhone. Andere stemmen worden nooit opgeslagen.",
+  "voices_07": "Stemafdrukken blijven op je iPhone. Die van iemand anders wordt alleen bewaard als je die persoon toevoegt, nadat je hebt bevestigd dat die ermee instemt.",
   "voices_08": "Optioneel en standaard uit. Snelheid gebaseerd op interne tests op iPhone 17 Pro Max.",
   "voices_09": "Vier zinnen uit een vergadering worden één voor één gehoord en gemarkeerd als Ik, Ander 1, Ander 2 en Ik; de drie stemmen verzamelen zich bovenaan.",
   "languages_01": "Talen",
@@ -214,7 +215,7 @@
         },
         {
           "q": "Hoe onderscheidt DayRecall stemmen?",
-          "a": "Zet <strong>Markeer wie spreekt</strong> aan en lees vijf korte kaartjes hardop voor, ongeveer een minuut. Vanaf dan krijgen jouw regels het label Ik en krijgt elke andere spreker in een gesprek een eigen nummer: Ander 1, Ander 2 enzovoort. Je stemprofiel blijft op je iPhone en dat van anderen wordt niet bewaard. De functie is optioneel en staat standaard uit."
+          "a": "Zet <strong>Markeren wie er praat</strong> aan en lees vijf korte kaartjes hardop voor, ongeveer een minuut. Vanaf dan krijgen jouw regels het label Ik. In <strong>Mijn stem</strong> kun je ook maximaal 4 mensen toevoegen met wie je vaak praat: vraag het ze eerst, daarna leest ieder de kaartjes hardop voor op jouw iPhone, en bij hun regels in nieuwe opnamen staat hun naam. Ieder ander in een gesprek krijgt een nummer: Ander 1, Ander 2 enzovoort. Jouw stemprofiel en dat van hen blijven op je iPhone, en van niemand die je niet hebt toegevoegd wordt een stemprofiel bewaard. De functie is optioneel en staat standaard uit."
         },
         {
           "q": "Kan ik een dag aan mijn eigen AI-app overdragen?",
@@ -244,7 +245,7 @@
       "items": [
         {
           "q": "Verlaat er iets mijn iPhone?",
-          "a": "Met je eigen API geselecteerd en delen toegestaan worden nieuwe transcripties automatisch in groepen verstuurd om taken te vinden, ook zonder vragen. ‘Hier schrijven’ stuurt de geselecteerde daggesprekken voor een overzicht naar die dienst, inclusief vastgelegde plaatsen indien aanwezig en Gezondheid-labels en -waarden alleen als je ze toevoegt. Vragen sturen de vraag en passende fragmenten; de vraag kan eerst apart worden verstuurd voor zoeken. Audio en stemprofiel gaan nooit naar de API. Je kunt een dag ook delen met een AI-app. Apple Kaarten en reservekopieën hebben eigen gegevensstromen, uitgelegd in het privacybeleid."
+          "a": "Met je eigen API geselecteerd en delen toegestaan worden nieuwe transcripties automatisch in groepen verstuurd om taken te vinden, ook zonder vragen. ‘Hier schrijven’ stuurt de geselecteerde daggesprekken voor een overzicht naar die dienst, inclusief vastgelegde plaatsen indien aanwezig en Gezondheid-labels en -waarden alleen als je ze toevoegt. Vragen sturen de vraag en passende fragmenten; de vraag kan eerst apart worden verstuurd voor zoeken. Audio en stemprofielen worden nooit naar de API gestuurd. Als je mensen hebt toegevoegd met wie je praat, kunnen hun namen, en hun relatie tot jou en je notitie als je die hebt ingevuld, met de tekst worden meegestuurd. Staat <strong>Vertel de AI wie ze zijn</strong> uit, dan krijgen hun regels in plaats daarvan het label Ander A, Ander B enzovoort; een naam die hardop is uitgesproken, blijft in de tekst staan. Je kunt een dag ook delen met een AI-app; dat bestand bevat hun namen, relatie en notitie, hoe de schakelaar ook staat. Apple Kaarten en reservekopieën hebben eigen gegevensstromen, uitgelegd in het privacybeleid."
         },
         {
           "q": "Leest DayRecall mijn Gezondheid-gegevens?",
@@ -256,7 +257,7 @@
         },
         {
           "q": "Hoe verwijder ik mijn gegevens?",
-          "a": "Verwijder een opname met tekst en taken vanaf de eigen pagina, of alles via <strong>Instellingen › Privacy › Gehele geheugen wissen</strong>. <strong>Verwijder mijn stem</strong> wist je stemprofiel. De app verwijderen wist de opgeslagen gegevens van je apparaten; kopieën in eerdere reservekopieën blijven tot die worden vervangen."
+          "a": "Verwijder een opname met tekst en taken vanaf de eigen pagina, of het hele geheugen via <strong>Instellingen › Privacy › Wis het hele geheugen</strong>. Stemprofielen staan daar los van: <strong>Mijn stem verwijderen</strong> wist dat van jou en die van de mensen die je hebt toegevoegd, en in <strong>Mijn stem</strong> kun je één persoon verwijderen. De app verwijderen wist de opgeslagen gegevens van je apparaten; kopieën in eerdere reservekopieën blijven tot die worden vervangen."
         },
         {
           "q": "Moet ik mensen vertellen dat DayRecall luistert?",
@@ -269,7 +270,7 @@
       "items": [
         {
           "q": "Hoe werkt de Mac-app samen met iPhone en Apple Watch?",
-          "a": "Mac kan een fysieke vergadering opnemen of je microfoon met een gekozen vergaderapp. Automatische transcriptie vereist een ondersteunde Mac met macOS 26 of nieuwer. Koppel je eigen iPhone om bewaarde tekst, notities, titels, taakwijzigingen en apparaatstatus via een versleuteld lokaal netwerk te delen; houd beide apps open. Audiohulp schakel je apart in en iCloud-delen is optioneel. Mac-audio wordt na het bewaren van het transcript verwijderd; bij mislukte transcriptie blijft ze voor een nieuwe poging bewaard."
+          "a": "De Mac-app is in ontwikkeling en is nog niet uitgebracht. Dit moet hij straks kunnen. Mac kan een fysieke vergadering opnemen of je microfoon met een gekozen vergaderapp. Automatische transcriptie vereist een ondersteunde Mac met macOS 26 of nieuwer. Koppel je eigen iPhone om bewaarde tekst, notities, titels, taakwijzigingen en apparaatstatus via een versleuteld lokaal netwerk te delen; houd beide apps open. Audiohulp schakel je apart in en iCloud-delen is optioneel. Mac-audio wordt na het bewaren van het transcript verwijderd; bij mislukte transcriptie blijft ze voor een nieuwe poging bewaard."
         },
         {
           "q": "Hoe maak ik een reservekopie van mijn bibliotheek?",
@@ -290,7 +291,7 @@
         },
         {
           "q": "Wat kost DayRecall?",
-          "a": "DayRecall is gratis te downloaden uit de App Store. Probeer alles 3 dagen gratis en ontgrendel het daarna met één aankoop in de app; de App Store toont de prijs voor jouw land voordat je koopt. Elke toekomstige update is inbegrepen: er is geen abonnement en niets wordt verlengd. Als je DayRecall vóór 7 november 2026 (UTC) hebt gekregen, is het al volledig ontgrendeld."
+          "a": "DayRecall is gratis te downloaden uit de App Store. Probeer alles 3 dagen gratis en ontgrendel het daarna met één aankoop in de app; de App Store toont de prijs voor jouw land voordat je koopt. Elke toekomstige update is inbegrepen, en ook de Mac-app, die nog in ontwikkeling is: daarvoor is geen tweede aankoop nodig. Er is geen abonnement en niets wordt verlengd."
         },
         {
           "q": "Wordt er nog aan DayRecall gewerkt?",
@@ -298,7 +299,7 @@
         },
         {
           "q": "Hoe krijg ik hulp?",
-          "a": "Schrijf naar support@dayrecall.com en vertel wanneer het gebeurde en op welk apparaat. Een logboek helpt het meest: <strong>Instellingen › Ontwikkelaarsopties › Logboeken › Deel logboek</strong>."
+          "a": "Schrijf naar support@dayrecall.com en vertel wanneer het gebeurde en op welk apparaat. Een logboek helpt het meest: <strong>Instellingen › Help › Logboeken › Deel logboek</strong>."
         }
       ]
     }
@@ -327,7 +328,7 @@
         "name": "Mac",
         "tag": "Optioneel · Bèta",
         "software": "<span class=\"nw\">macOS 15</span> <span class=\"nw\">of nieuwer</span>",
-        "details": "Automatische transcriptie vereist een ondersteunde Mac met macOS&nbsp;26 of nieuwer. Koppelt aan je iPhone via een versleuteld lokaal netwerk."
+        "details": "In ontwikkeling, nog niet uitgebracht. Automatische transcriptie vereist een ondersteunde Mac met macOS&nbsp;26 of nieuwer. Koppelt aan je iPhone via een versleuteld lokaal netwerk."
       }
     ],
     "note": "Taken, dagoverzichten en antwoorden gebruiken het model op je iPhone, waarvoor Apple Intelligence nodig is, of je eigen API, waarvoor dat niet nodig is."
@@ -816,6 +817,74 @@
   "updates_latest": "Bijgewerkt {date}: {title}",
   "updates_follow_text": "We plaatsen nieuws op TikTok, X en Instagram. Voor hulp of feedback mail je naar <a href=\"mailto:support@dayrecall.com\">support@dayrecall.com</a>: daar reageren we.",
   "updates": {
+    "1.4.6": {
+      "groups": [
+        {
+          "title": "Proefperiode",
+          "items": [
+            "Na de proefperiode van 3 dagen volgt nu een afrondingsdag: er wordt niets nieuws opgenomen, maar je kunt nog wel taken en dagoverzichten krijgen van wat je tijdens de proefperiode hebt opgenomen."
+          ]
+        },
+        {
+          "title": "Oplossingen",
+          "items": [
+            "Opgelost: op iOS 27 kon het zoeken naar taken vastlopen, waardoor latere opnamen bleven wachten.",
+            "Bij Vandaag en Taken blijft het laadsymbool niet meer eindeloos draaien nadat je omlaag hebt getrokken om te vernieuwen.",
+            "Een paar weergaveproblemen opgelost: het venster met de voorwaarden en het privacybeleid, de regel die wordt afgespeeld in de lichte weergave, en de luistertijden in Instellingen."
+          ]
+        },
+        {
+          "title": "Verbeteringen",
+          "items": [
+            "Wacht er veel op vertaling? Doe eerst alleen de laatste 3 dagen en vertaal oudere regels later via de vertaalinstellingen.",
+            "Bij oudere taken staat de datum waarop ze zijn gehoord.",
+            "Een paar teksten vertaald die altijd in het Engels verschenen."
+          ]
+        }
+      ]
+    },
+    "1.4.5": {
+      "groups": [
+        {
+          "title": "Proefperiode",
+          "items": [
+            "Je kunt de proefperiode al starten voordat spraak-naar-tekst of de AI klaar is; de pagina vertelt je wat je moet instellen.",
+            "De proefperiode gaat op datum: je krijgt 3 dagen, plus de rest van de dag waarop je begint."
+          ]
+        },
+        {
+          "title": "Feedback",
+          "items": [
+            "Nieuw in Instellingen > Help: Feedback versturen, om ons rechtstreeks te e-mailen."
+          ]
+        },
+        {
+          "title": "Oplossingen",
+          "items": [
+            "Een geval opgelost waarin een taak kon worden gemist.",
+            "Als feestdagen worden overgeslagen, reiken de herinneringen op Apple Watch nu verder vooruit."
+          ]
+        }
+      ]
+    },
+    "1.4.4": {
+      "groups": [
+        {
+          "title": "Taken",
+          "items": [
+            "Je kunt taken nu bewerken en verwijderen: tik op het potlood ernaast, of houd een taak ingedrukt.",
+            "Taken in Herinneringen worden mee gewijzigd of verwijderd. Activiteiten die al aan Agenda zijn toegevoegd, veranderen niet vanzelf."
+          ]
+        },
+        {
+          "title": "Vergadernotities",
+          "items": [
+            "Vergadernotities die je hebt verwijderd, komen niet meer terug.",
+            "Als je wijzigt wat er in een vergadering is gezegd, worden oude notities die niet meer kloppen niet bewaard."
+          ]
+        }
+      ]
+    },
     "1.4.3": {
       "title": "Gratis downloaden: probeer het, en ontgrendel het één keer",
       "lead": "De eerste App Store-versie sinds 0.2.32, met alles van 0.2.33 tot 1.4.2 hieronder.",
@@ -826,7 +895,6 @@
             "Gratis te downloaden. Begin met een proefperiode van 3 dagen met alles, en ontgrendel DayRecall daarna met één aankoop. Geen abonnement, geen automatische betaling.",
             "De proefperiode begint wanneer je op „Gratis proefperiode van 3 dagen starten“ tikt en Apple dat bevestigt, en duurt 72 uur achter elkaar. Opnieuw installeren, een nieuwe telefoon of het herstellen van aankopen start hem niet opnieuw.",
             "Eén aankoop ontgrendelt DayRecall op iPhone en Apple Watch.",
-            "Als je DayRecall vóór 7 november (UTC) hebt gekocht of gratis hebt gedownload, is het voor jou volledig ontgrendeld: geen proefperiode, niets meer te betalen.",
             "Na de proefperiode hebben nieuwe opnamen, audio-imports en nieuwe AI-taken de ontgrendeling nodig. Wat je al hebt opgenomen blijft van jou om te bekijken, te doorzoeken, te exporteren en te verwijderen; opnamen die al op je horloge staan, komen nog steeds binnen en worden tekst."
           ]
         },

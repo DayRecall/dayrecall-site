@@ -1,7 +1,18 @@
 {
-  "updated": "2026-10-29",
-  "reason": "Nothing pending: the Mac app, meeting and Apple Watch privacy and terms wording of 29 October 2026 was translated into the 12 other languages in the batch of that day (machine translation, not yet reviewed by a native-speaking lawyer).",
+  "updated": "2026-11-29",
+  "reason": "Voiceprints of people the user adds, and the log path in public builds: six site sentences and privacy 4.4(b) were wrong or incomplete. The 12 other languages show the English text (for the privacy policy, the whole page) until they are translated.",
   "locales": [],
-  "strings": [],
-  "documents": {}
+  "strings": [
+    "voices_03",
+    "voices_07",
+    "faq[3].items[3].a",
+    "faq[5].items[0].a",
+    "faq[5].items[3].a",
+    "faq[7].items[3].a"
+  ],
+  "documents": {
+    "privacy": [
+      "4.4"
+    ]
+  }
 }

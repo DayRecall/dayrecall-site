@@ -55,6 +55,7 @@
   "devices_06": "Begge sammen</h3><p>Én tidslinje for dagen. Det, begge hører, vises én gang, og hvis uret stopper, kan din iPhone tage over.",
   "devices_07": "Det starter med Apple Watch og iPhone: hver enhed, der lytter, lægger til ét fælles minde.",
   "devices_08": "Når iPhone er væk, lytter uret videre og gemmer tre klip. Når iPhone er tilbage kl. 11:00, flyttes klippene over og vises som tekst.",
+  "devices_09": "Under udvikling</span></h3><p>Mac-appen er stadig under udvikling og er ikke udkommet endnu.",
   "battery_01": "Batteri",
   "battery_02": "Lytter hele dagen. Batteriet mærker næsten ingenting.",
   "battery_03": "En arbejdsdag fra 9:00 til 18:00: samtalerne lyser op langs dagen, og batteriforbruget til lytning stiger kun til omkring 8&nbsp;%.",
@@ -73,11 +74,11 @@
   "battery_16": "Baseret på DayRecalls interne test på iPhone 17 Pro Max, oktober 2026. Behandlingstiden varierer med model og brug.",
   "voices_01": "Stemmer",
   "voices_02": "Kender din stemme. Skiller alle andre ad.",
-  "voices_03": "Læs fem små kort op én gang, cirka et minut, så bliver alt, du siger, markeret <span class=\"tag-me\">Mig</span>. Alle andre i samtalen får hver sit eget nummer, <span class=\"tag-other\">Anden 1</span>, <span class=\"tag-other\">Anden 2</span> og så videre, så dine løfter og løfterne til dig aldrig blandes sammen.",
+  "voices_03": "Læs fem små kort op én gang, cirka et minut, så bliver alt, du siger, markeret <span class=\"tag-me\">Mig</span>. Tilføj op til 4 personer, du ofte taler med, så står deres navne ved deres linjer. Alle andre i samtalen får hver sit eget nummer, <span class=\"tag-other\">Anden 1</span>, <span class=\"tag-other\">Anden 2</span> og så videre, så dine løfter og løfterne til dig aldrig blandes sammen.",
   "voices_04": "Flere talere i samme samtale, hver for sig",
   "voices_05": "Opgaver ved, hvis løfte det var",
   "voices_06": "Talergenkendelse for en times samtale på 4,4 sekunder",
-  "voices_07": "Dit stemmeaftryk bliver på din iPhone. Andres stemmer gemmes aldrig.",
+  "voices_07": "Stemmeaftryk bliver på din iPhone. En andens gemmes kun, hvis du tilføjer vedkommende, efter at du har bekræftet, at personen er indforstået.",
   "voices_08": "Valgfri og slået fra som standard. Hastighed baseret på intern test på iPhone 17 Pro Max.",
   "voices_09": "Fire linjer fra et møde høres én ad gangen og markeres Mig, Anden 1, Anden 2 og Mig; de tre stemmer samles øverst.",
   "languages_01": "Sprog",
@@ -214,7 +215,7 @@
         },
         {
           "q": "Hvordan skelner DayRecall mellem stemmer?",
-          "a": "Slå <strong>Markér hvem der taler</strong> til, og læs fem korte kort højt; det tager cirka et minut. Derefter markeres dine linjer med Mig, og alle andre i en samtale får et nummer: Anden 1, Anden 2 og så videre. Dit stemmeaftryk bliver på din iPhone, og andres gemmes ikke. Funktionen er valgfri og slået fra som standard."
+          "a": "Slå <strong>Markér, hvem der taler</strong> til, og læs fem korte kort højt; det tager cirka et minut. Fra da af markeres dine linjer med Mig. Under <strong>Min stemme</strong> kan du også tilføje op til 4 personer, du ofte taler med: Spørg dem først, derefter læser hver af dem kortene højt på din iPhone, og deres navne står ved deres linjer i nye optagelser. Alle andre i en samtale får et nummer: Anden 1, Anden 2 og så videre. Dit stemmeaftryk og deres bliver på din iPhone, og der gemmes intet stemmeaftryk af nogen, du ikke har tilføjet. Funktionen er valgfri og slået fra som standard."
         },
         {
           "q": "Kan jeg overdrage en dag til min egen AI-app?",
@@ -244,7 +245,7 @@
       "items": [
         {
           "q": "Forlader noget min iPhone?",
-          "a": "Når din egen API er valgt, og deling er tilladt, sendes nye transskriptioner automatisk i portioner for at finde opgaver, også uden spørgsmål. Skriv den her sender dagens valgte samtaler til tjenesten for en opsummering, med registrerede steder, hvis de findes, og kun sundhedsetiketter og værdier, hvis du vælger at tilføje dem. Spørgsmål sender spørgsmålet og relevante uddrag; spørgsmålet kan først sendes alene til søgning. Lyd og stemmeaftryk sendes aldrig til API'en. Du kan også dele en dag med en AI-app. Apple Kort og sikkerhedskopier har egne datastrømme, forklaret i privatlivspolitikken."
+          "a": "Når din egen API er valgt, og deling er tilladt, sendes nye transskriptioner automatisk i portioner for at finde opgaver, også uden spørgsmål. Skriv den her sender dagens valgte samtaler til tjenesten for en opsummering, med registrerede steder, hvis de findes, og kun sundhedsetiketter og værdier, hvis du vælger at tilføje dem. Spørgsmål sender spørgsmålet og relevante uddrag; spørgsmålet kan først sendes alene til søgning. Lyd og stemmeaftryk sendes aldrig til API'en. Har du tilføjet personer, du taler med, kan deres navne, samt deres relation til dig og din note, hvis du har angivet dem, blive sendt med teksten. Når <strong>Fortæl AI'en, hvem de er</strong> er slået fra, markeres deres linjer i stedet Anden A, Anden B og så videre; et navn, der blev sagt højt, bliver stående i teksten. Du kan også dele en dag med en AI-app; den fil indeholder deres navne, relation og note, uanset hvordan kontakten står. Apple Kort og sikkerhedskopier har egne datastrømme, forklaret i privatlivspolitikken."
         },
         {
           "q": "Læser DayRecall mine sundhedsdata?",
@@ -256,7 +257,7 @@
         },
         {
           "q": "Hvordan sletter jeg mine data?",
-          "a": "Slet en optagelse med dens tekst og opgaver på dens side, eller slet alt under <strong>Indstillinger › Privatliv › Slet alle minder</strong>. <strong>Slet min stemme</strong> fjerner dit stemmeaftryk. Når du sletter appen, fjernes det, den har gemt på dine enheder. Kopier i tidligere sikkerhedskopier bliver, indtil disse sikkerhedskopier erstattes."
+          "a": "Slet en optagelse med dens tekst og opgaver på dens side, eller slet hele hukommelsen under <strong>Indstillinger › Anonymitet › Slet hele hukommelsen</strong>. Stemmeaftryk er adskilt fra det: <strong>Slet min stemme</strong> fjerner dit og dem, der hører til de personer, du har tilføjet, og du kan fjerne en enkelt person under <strong>Min stemme</strong>. Når du sletter appen, fjernes det, den har gemt på dine enheder. Kopier i tidligere sikkerhedskopier bliver, indtil disse sikkerhedskopier erstattes."
         },
         {
           "q": "Skal jeg fortælle andre, at DayRecall lytter?",
@@ -269,7 +270,7 @@
       "items": [
         {
           "q": "Hvordan fungerer Mac-appen med iPhone og Apple Watch?",
-          "a": "Mac kan optage et fysisk møde eller din mikrofon sammen med en valgt mødeapp. Automatisk transskription kræver en understøttet Mac med macOS 26 eller nyere. Par din egen iPhone for at dele gemt tekst, noter, titler, opgaveændringer og enhedsstatus via et krypteret lokalt netværk; hold begge apps åbne. Lydhjælp aktiveres særskilt, og iCloud-deling er valgfri. Mac-lyd fjernes, når transskriptionen er gemt; mislykkes den, beholdes lyden til et nyt forsøg."
+          "a": "Mac-appen er under udvikling og er ikke udgivet endnu. Her er, hvad den bliver bygget til at kunne. Mac kan optage et fysisk møde eller din mikrofon sammen med en valgt mødeapp. Automatisk transskription kræver en understøttet Mac med macOS 26 eller nyere. Par din egen iPhone for at dele gemt tekst, noter, titler, opgaveændringer og enhedsstatus via et krypteret lokalt netværk; hold begge apps åbne. Lydhjælp aktiveres særskilt, og iCloud-deling er valgfri. Mac-lyd fjernes, når transskriptionen er gemt; mislykkes den, beholdes lyden til et nyt forsøg."
         },
         {
           "q": "Hvordan sikkerhedskopierer jeg biblioteket?",
@@ -290,7 +291,7 @@
         },
         {
           "q": "Hvad koster DayRecall?",
-          "a": "DayRecall er gratis at hente i App Store. Prøv alt gratis i 3 dage, og lås den derefter op med ét køb i appen; App Store viser prisen for dit land, før du køber. Alle fremtidige opdateringer er inkluderet: der er intet abonnement, og intet fornyes. Hvis du fik DayRecall før 7. november 2026 (UTC), er den allerede helt oplåst."
+          "a": "DayRecall er gratis at hente i App Store. Prøv alt gratis i 3 dage, og lås den derefter op med ét køb i appen; App Store viser prisen for dit land, før du køber. Alle fremtidige opdateringer er inkluderet, og det samme er Mac-appen, som stadig er under udvikling: den kræver ikke et køb mere. Der er intet abonnement, og intet fornyes."
         },
         {
           "q": "Bliver DayRecall stadig udviklet?",
@@ -298,7 +299,7 @@
         },
         {
           "q": "Hvordan får jeg hjælp?",
-          "a": "Skriv til support@dayrecall.com, og fortæl, hvornår det skete, og på hvilken enhed. En log hjælper mest: <strong>Indstillinger › Udviklerindstillinger › Logfiler › Del log</strong>."
+          "a": "Skriv til support@dayrecall.com, og fortæl, hvornår det skete, og på hvilken enhed. En log hjælper mest: <strong>Indstillinger › Hjælp › Logfiler › Del log</strong>."
         }
       ]
     }
@@ -327,7 +328,7 @@
         "name": "Mac",
         "tag": "Valgfri · Beta",
         "software": "<span class=\"nw\">macOS 15</span> <span class=\"nw\">eller nyere</span>",
-        "details": "Automatisk transskription kræver en understøttet Mac med macOS&nbsp;26 eller nyere. Parres med din iPhone over et krypteret lokalt netværk."
+        "details": "Under udvikling, ikke udgivet endnu. Automatisk transskription kræver en understøttet Mac med macOS&nbsp;26 eller nyere. Parres med din iPhone over et krypteret lokalt netværk."
       }
     ],
     "note": "Opgaver, opsummeringer og svar bruger modellen på din iPhone, som kræver Apple Intelligence, eller din egen API, der ikke kræver det."
@@ -816,6 +817,74 @@
   "updates_latest": "Opdateret {date}: {title}",
   "updates_follow_text": "Vi deler nyheder på TikTok, X og Instagram. Til hjælp eller feedback skriver du til <a href=\"mailto:support@dayrecall.com\">support@dayrecall.com</a>: der svarer vi.",
   "updates": {
+    "1.4.6": {
+      "groups": [
+        {
+          "title": "Prøveperiode",
+          "items": [
+            "Efter den 3 dage lange prøveperiode følger nu en afslutningsdag: der optages ikke noget nyt, men du kan stadig få opgaver og daglige opsummeringer for det, du optog i prøveperioden."
+          ]
+        },
+        {
+          "title": "Rettelser",
+          "items": [
+            "Rettet: på iOS 27 kunne søgningen efter opgaver gå i stå, så senere optagelser blev ved med at vente.",
+            "Når du trækker ned for at opdatere under I dag og Opgaver, bliver indikatoren ikke længere ved med at snurre.",
+            "Rettet nogle få visningsfejl: arket med vilkår og privatlivspolitik, linjen, der afspilles, i lys tilstand og lyttetiderne i Indstillinger."
+          ]
+        },
+        {
+          "title": "Forbedringer",
+          "items": [
+            "Venter der meget på at blive oversat? Tag kun de sidste 3 dage først, og oversæt ældre linjer senere fra oversættelsesindstillingerne.",
+            "Ældre opgaver viser datoen for, hvornår de blev hørt.",
+            "Oversat nogle få tekster, som altid blev vist på engelsk."
+          ]
+        }
+      ]
+    },
+    "1.4.5": {
+      "groups": [
+        {
+          "title": "Prøveperiode",
+          "items": [
+            "Du kan starte prøveperioden, også før tale til tekst eller AI er klar; siden fortæller dig, hvad du skal sætte op.",
+            "Prøveperioden følger datoen: du får 3 dage plus resten af den dag, du starter."
+          ]
+        },
+        {
+          "title": "Feedback",
+          "items": [
+            "Nyt i Indstillinger > Hjælp: Send feedback, så du kan sende os en e-mail direkte."
+          ]
+        },
+        {
+          "title": "Rettelser",
+          "items": [
+            "Rettet et tilfælde, hvor en opgave kunne blive overset.",
+            "Når helligdage springes over, rækker påmindelserne på Apple Watch nu længere frem."
+          ]
+        }
+      ]
+    },
+    "1.4.4": {
+      "groups": [
+        {
+          "title": "Opgaver",
+          "items": [
+            "Du kan nu redigere og slette opgaver: tryk på blyanten ved siden af en opgave, eller tryk og hold på den.",
+            "Opgaver i Påmindelser ændres eller slettes sammen med dem. Begivenheder, der allerede er føjet til Kalender, ændres ikke af sig selv."
+          ]
+        },
+        {
+          "title": "Mødereferater",
+          "items": [
+            "Mødereferater, du har slettet, dukker ikke længere op igen.",
+            "Når du ændrer, hvad der blev sagt i et møde, beholdes gamle referater, der ikke længere passer, ikke."
+          ]
+        }
+      ]
+    },
     "1.4.3": {
       "title": "Gratis at hente: prøv, og lås op én gang",
       "lead": "Den første App Store-version siden 0.2.32, med alt fra 0.2.33 til 1.4.2 nedenfor.",
@@ -826,7 +895,6 @@
             "Gratis at hente. Start med en 3-dages prøveperiode med alt, og lås derefter DayRecall op med ét køb. Intet abonnement og ingen automatisk betaling.",
             "Prøveperioden starter, når du trykker på ”Start gratis 3-dages prøveperiode”, og Apple bekræfter det, og den varer 72 timer i træk. Geninstallation, en ny telefon eller gendannelse af køb starter den ikke forfra.",
             "Ét køb låser DayRecall op på iPhone og Apple Watch.",
-            "Hvis du fik DayRecall før 7. november (UTC), som betalt eller gratis download, er den fuldt oplåst for dig: ingen prøveperiode og intet mere at betale.",
             "Efter prøveperioden kræver nye optagelser, lydimport og nye AI-opgaver oplåsning. Det, du allerede har optaget, er dit at se, søge i, eksportere og slette, og optagelser, der allerede ligger på dit ur, kommer stadig frem og bliver til tekst."
           ]
         },

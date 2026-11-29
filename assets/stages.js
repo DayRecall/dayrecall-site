@@ -163,6 +163,7 @@
     turn: [['path', 's', { d: 'M6.5 5.5v5.7a3.3 3.3 0 0 0 3.3 3.3H18M14.2 10.7l3.8 3.8-3.8 3.8' }]],
     mail: [['rect', 's', { x: 3.5, y: 5.5, width: 17, height: 13, rx: 2.5 }], ['path', 's', { d: 'M4.5 7.5l7.5 5.6 7.5-5.6' }]],
     phone: [['rect', 's', { x: 6.5, y: 2.8, width: 11, height: 18.4, rx: 2.8 }], ['path', 's', { d: 'M10.6 5.8h2.8' }]],
+    laptop: [['rect', 's', { x: 5, y: 5, width: 14, height: 10.5, rx: 2 }], ['path', 's', { d: 'M2.8 19h18.4' }]],
     devices: [
       ['rect', 's', { x: 3, y: 3.5, width: 10.5, height: 17, rx: 2.5 }],
       ['rect', 's', { x: 15.5, y: 8.5, width: 6, height: 7.5, rx: 2 }],

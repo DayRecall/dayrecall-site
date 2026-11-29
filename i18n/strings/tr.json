@@ -56,6 +56,7 @@
   "devices_06": "İkisi birlikte</h3><p>Gün için tek bir zaman tüneli. İkisinin de duyduğu şey yalnızca bir kez gösterilir; saat dinlemeyi durdurursa iPhone'unuz devralabilir.",
   "devices_07": "Apple Watch ve iPhone ile başlar: dinleyen her cihaz tek bir hafızaya ekler.",
   "devices_08": "iPhone uzaktayken saat dinlemeye devam eder ve üç klip tutar; saat 11:00'de iPhone'unuz geri geldiğinde klipler aktarılır ve metin olarak görünür.",
+  "devices_09": "Geliştiriliyor</span></h3><p>Mac uygulaması hâlâ geliştiriliyor ve henüz yayımlanmadı.",
   "battery_01": "Pil",
   "battery_02": "Gün boyu dinler. Pilinize neredeyse hiç dokunmaz.",
   "battery_03": "9:00–18:00 arası bir iş günü: konuşmalar gün boyunca işaretlenir ve dinlemenin kullandığı pil yalnızca yaklaşık %8'e çıkar.",
@@ -74,11 +75,11 @@
   "battery_16": "DayRecall tarafından Ekim 2026'da iPhone 17 Pro Max üzerinde yapılan dahili testlere dayanır. İşlem süresi iPhone modeline ve kullanıma göre değişir.",
   "voices_01": "Sesler",
   "voices_02": "Sesinizi tanır. Diğer herkesi birbirinden ayırır.",
-  "voices_03": "Beş kısa kartı bir kez, yaklaşık bir dakika içinde okuyun; söylediğiniz her şey <span class=\"tag-me\">Ben</span> olarak işaretlenir. Konuşmadaki diğer herkes kendi numarasını alır: <span class=\"tag-other\">Diğer 1</span>, <span class=\"tag-other\">Diğer 2</span> ve devamı; böylece verdiğiniz sözler ile size verilen sözler asla karışmaz.",
+  "voices_03": "Beş kısa kartı bir kez, yaklaşık bir dakika içinde okuyun; söylediğiniz her şey <span class=\"tag-me\">Ben</span> olarak işaretlenir. Sık konuştuğunuz en fazla 4 kişiyi ekleyin; söyledikleri satırlar adlarıyla gösterilir. Konuşmadaki diğer herkes kendi numarasını alır: <span class=\"tag-other\">Diğer 1</span>, <span class=\"tag-other\">Diğer 2</span> ve devamı; böylece verdiğiniz sözler ile size verilen sözler asla karışmaz.",
   "voices_04": "Bir konuşmada birden fazla konuşmacı, her biri ayrı ayrı tanınır",
   "voices_05": "Görevler, sözü kimin verdiğini bilir",
   "voices_06": "Bir saatlik konuşmada konuşmacı tanıma 4,4 saniyede",
-  "voices_07": "Ses iziniz iPhone'unuzda kalır. Diğer sesler hiçbir zaman saklanmaz.",
+  "voices_07": "Ses izleri iPhone'unuzda kalır. Başka birinin ses izi yalnızca, onay verdiğini doğruladıktan sonra o kişiyi eklerseniz saklanır.",
   "voices_08": "İsteğe bağlıdır ve varsayılan olarak kapalıdır. Hız, iPhone 17 Pro Max üzerindeki dahili teste dayanır.",
   "voices_09": "Bir toplantıdan dört satır tek tek dinlenir ve Ben, Diğer 1, Diğer 2 ve Ben olarak işaretlenir; üç ses en üstte bir araya gelir.",
   "languages_01": "Diller",
@@ -215,7 +216,7 @@
         },
         {
           "q": "DayRecall konuşmacıları nasıl ayırt eder?",
-          "a": "<strong>Konuşanı işaretle</strong> özelliğini açın ve yaklaşık 1 dakika boyunca 5 kısa kartı sesli okuyun. Bundan sonra söyledikleriniz Ben olarak işaretlenir; konuşmadaki diğer herkes Diğer 1, Diğer 2 gibi kendi numarasını alır. Ses iziniz iPhone'unuzda kalır ve başka kimseninki saklanmaz. Bu özellik isteğe bağlıdır ve varsayılan olarak kapalıdır."
+          "a": "<strong>Kimin konuştuğunu işaretle</strong> özelliğini açın ve yaklaşık 1 dakika boyunca 5 kısa kartı sesli okuyun. Bundan sonra söyledikleriniz Ben olarak işaretlenir. <strong>Sesim</strong> bölümünde sık konuştuğunuz en fazla 4 kişiyi de ekleyebilirsiniz: önce onlara sorun; ardından her biri kartları iPhone'unuzda sesli okur ve yeni kayıtlarda söyledikleri satırlar adlarıyla gösterilir. Konuşmadaki diğer herkes bir numara alır: Diğer 1, Diğer 2 ve devamı. Sizin ve onların ses izleri iPhone'unuzda kalır; eklemediğiniz hiç kimsenin ses izi saklanmaz. Bu özellik isteğe bağlıdır ve varsayılan olarak kapalıdır."
         },
         {
           "q": "Bir günü kendi AI uygulamama aktarabilir miyim?",
@@ -245,7 +246,7 @@
       "items": [
         {
           "q": "iPhone'umdan dışarı bir şey çıkar mı?",
-          "a": "Kendi API'niz seçili ve paylaşım izinliyken soru sormasanız da görev bulmak için yeni dökümler otomatik olarak gruplar hâlinde gönderilir. Burada yaz, seçili günün konuşmalarını özet için hizmete gönderir; kayıtlı yerler varsa eklenir, Sağlık etiketleri ve değerleri yalnızca siz seçerseniz eklenir. Sorular, soruyu ve eşleşen alıntıları gönderir; arama için önce tek başına soru gönderilebilir. Ses ve ses iziniz asla API'ye gönderilmez. Günü yapay zekâ uygulamasıyla da paylaşabilirsiniz. Apple Harita ve yedeklerin veri akışları Gizlilik Politikası'nda açıklanır."
+          "a": "Kendi API'niz seçili ve paylaşım izinliyken soru sormasanız da görev bulmak için yeni dökümler otomatik olarak gruplar hâlinde gönderilir. Burada yaz, seçili günün konuşmalarını özet için hizmete gönderir; kayıtlı yerler varsa eklenir, Sağlık etiketleri ve değerleri yalnızca siz seçerseniz eklenir. Sorular, soruyu ve eşleşen alıntıları gönderir; arama için önce tek başına soru gönderilebilir. Ses ve ses izleri asla API'ye gönderilmez. Konuştuğunuz kişileri eklediyseniz adları ve, belirttiyseniz, sizinle ilişkileri ile onlar hakkındaki notunuz metinle birlikte gidebilir. <strong>Yapay zekaya kim olduklarını söyleyin</strong> kapalıyken söyledikleri satırlar bunun yerine Diğer A, Diğer B gibi etiketlenir; yüksek sesle söylenmiş bir ad metinde kalır. Günü yapay zekâ uygulamasıyla da paylaşabilirsiniz; bu dosya, bu ayar açık da olsa kapalı da olsa adlarını, ilişkilerini ve notu içerir. Apple Harita ve yedeklerin veri akışları Gizlilik Politikası'nda açıklanır."
         },
         {
           "q": "DayRecall Sağlık verilerimi okur mu?",
@@ -257,7 +258,7 @@
         },
         {
           "q": "Verilerimi nasıl silerim?",
-          "a": "Bir kaydı, metni ve görevleriyle birlikte kendi sayfasından silebilir veya <strong>Ayarlar › Gizlilik › Tüm anıları sil</strong> ile her şeyi silebilirsiniz. <strong>Sesimi sil</strong> ses izinizi kaldırır. Uygulamayı silmek cihazlarınızda sakladıklarını kaldırır; önceki yedeklemelerdeki kopyalar o yedeklemeler değiştirilene kadar kalır."
+          "a": "Bir kaydı metni ve görevleriyle birlikte kendi sayfasından, tüm anıları ise <strong>Ayarlar › Gizlilik › Tüm hafızayı sil</strong> ile silebilirsiniz. Ses izleri bundan ayrıdır: <strong>Sesimi sil</strong> sizinkini ve eklediğiniz kişilerinkini kaldırır; tek bir kişiyi <strong>Sesim</strong> bölümünden kaldırabilirsiniz. Uygulamayı silmek cihazlarınızda sakladıklarını kaldırır; önceki yedeklemelerdeki kopyalar o yedeklemeler değiştirilene kadar kalır."
         },
         {
           "q": "DayRecall'ın dinlediğini insanlara söylemeli miyim?",
@@ -270,7 +271,7 @@
       "items": [
         {
           "q": "Mac uygulaması iPhone ve Apple Watch ile nasıl çalışır?",
-          "a": "Mac yüz yüze toplantıyı veya mikrofonunuzla seçtiğiniz toplantı uygulamasının sesini kaydedebilir. Otomatik yazıya dökme macOS 26 veya yenisini kullanan desteklenen bir Mac gerektirir. Kayıtlı metni, notları, başlıkları, görev güncellemelerini ve cihaz durumunu şifreli yerel ağda paylaşmak için kendi iPhone’unuzu eşleyip iki uygulamayı açık tutun. Ses yardımı ayrı açılır, iCloud paylaşımı isteğe bağlıdır. Mac sesi döküm kaydedilince kaldırılır; yazıya dökme başarısızsa yeniden denemek için tutulur."
+          "a": "Mac uygulaması geliştirme aşamasında ve henüz yayımlanmadı. Aşağıda, ne yapmak üzere geliştirildiği anlatılıyor. Mac yüz yüze toplantıyı veya mikrofonunuzla seçtiğiniz toplantı uygulamasının sesini kaydedebilir. Otomatik yazıya dökme macOS 26 veya yenisini kullanan desteklenen bir Mac gerektirir. Kayıtlı metni, notları, başlıkları, görev güncellemelerini ve cihaz durumunu şifreli yerel ağda paylaşmak için kendi iPhone’unuzu eşleyip iki uygulamayı açık tutun. Ses yardımı ayrı açılır, iCloud paylaşımı isteğe bağlıdır. Mac sesi döküm kaydedilince kaldırılır; yazıya dökme başarısızsa yeniden denemek için tutulur."
         },
         {
           "q": "Kitaplığımı nasıl yedeklerim?",
@@ -291,7 +292,7 @@
         },
         {
           "q": "DayRecall ne kadar?",
-          "a": "DayRecall App Store'dan ücretsiz indirilir. Her özelliği 3 gün ücretsiz deneyin, sonra uygulama içi tek bir satın almayla kilidini açın; App Store, satın almadan önce ülkeniz için fiyatı gösterir. Gelecekteki tüm güncellemeler dahildir: abonelik yoktur ve hiçbir şey yenilenmez. DayRecall'ı 7 Kasım 2026 (UTC) tarihinden önce edindiyseniz, zaten tüm özellikleriyle açıktır."
+          "a": "DayRecall App Store'dan ücretsiz indirilir. Her özelliği 3 gün ücretsiz deneyin, sonra uygulama içi tek bir satın almayla kilidini açın; App Store, satın almadan önce ülkeniz için fiyatı gösterir. Gelecekteki tüm güncellemeler dahildir; hâlâ geliştirme aşamasında olan Mac uygulaması da dahildir: onun için ikinci bir satın alma gerekmez. Abonelik yoktur ve hiçbir şey yenilenmez."
         },
         {
           "q": "DayRecall hâlâ geliştiriliyor mu?",
@@ -299,7 +300,7 @@
         },
         {
           "q": "Nasıl yardım alabilirim?",
-          "a": "support@dayrecall.com adresine yazın; sorunun ne zaman ve hangi cihazda yaşandığını bildirin. En çok günlük kaydı işe yarar: <strong>Ayarlar › Geliştirici seçenekleri › Günlükler › Günlüğü paylaş</strong>."
+          "a": "support@dayrecall.com adresine yazın; sorunun ne zaman ve hangi cihazda yaşandığını bildirin. En çok günlük kaydı işe yarar: <strong>Ayarlar › Yardım › Günlükler › Günlüğü paylaş</strong>."
         }
       ]
     }
@@ -328,7 +329,7 @@
         "name": "Mac",
         "tag": "İsteğe bağlı · Beta",
         "software": "<span class=\"nw\">macOS 15</span> <span class=\"nw\">veya üzeri</span>",
-        "details": "Otomatik yazıya dökme, macOS&nbsp;26 veya üzerini çalıştıran desteklenen bir Mac gerektirir. Şifreli yerel ağ üzerinden iPhone'unuzla eşleşir."
+        "details": "Geliştirme aşamasında, henüz yayımlanmadı. Otomatik yazıya dökme, macOS&nbsp;26 veya üzerini çalıştıran desteklenen bir Mac gerektirir. Şifreli yerel ağ üzerinden iPhone'unuzla eşleşir."
       }
     ],
     "note": "Görevler, özetler ve yanıtlar, iPhone'unuzdaki modeli (Apple Intelligence gerektirir) ya da kendi API'nizi (gerektirmez) kullanır."
@@ -360,6 +361,74 @@
   "updates_latest": "{date} güncellendi: {title}",
   "updates_follow_text": "Haberleri TikTok, X ve Instagram'da paylaşıyoruz. Yardım ya da geri bildirim için <a href=\"mailto:support@dayrecall.com\">support@dayrecall.com</a> adresine yazın: yanıtı oradan veriyoruz.",
   "updates": {
+    "1.4.6": {
+      "groups": [
+        {
+          "title": "Deneme",
+          "items": [
+            "3 günlük denemenin ardından artık bir toparlanma günü geliyor: yeni kayıt yapılmaz ama deneme sırasında kaydettikleriniz için görevleri ve günlük özetleri almaya devam edebilirsiniz."
+          ]
+        },
+        {
+          "title": "Düzeltmeler",
+          "items": [
+            "Düzeltildi: iOS 27'de görev bulma işlemi takılıp sonraki kayıtları beklemede bırakabiliyordu.",
+            "Bugün ve Görevler sayfalarında yenilemek için aşağı çektiğinizde gösterge artık dönüp durmuyor.",
+            "Birkaç görüntüleme sorunu düzeltildi: Koşullar ve Gizlilik penceresi, açık modda oynatılan satır ve Ayarlar'daki dinleme saatleri."
+          ]
+        },
+        {
+          "title": "İyileştirmeler",
+          "items": [
+            "Çeviri bekleyen çok şey mi var? Önce yalnızca son 3 günü çevirin, daha eski satırları sonra çeviri ayarlarından çevirin.",
+            "Daha eski görevlerde, duyuldukları tarih gösteriliyor.",
+            "Her zaman İngilizce görünen birkaç metin çevrildi."
+          ]
+        }
+      ]
+    },
+    "1.4.5": {
+      "groups": [
+        {
+          "title": "Deneme",
+          "items": [
+            "Konuşmayı yazıya dökme veya yapay zekâ henüz hazır olmasa da denemeyi başlatabilirsiniz; sayfa neyi ayarlamanız gerektiğini söyler.",
+            "Deneme tarihe göre sayılır: 3 gün, ayrıca başladığınız günün kalan kısmı sizindir."
+          ]
+        },
+        {
+          "title": "Geri bildirim",
+          "items": [
+            "Ayarlar > Yardım'da yeni: Geri bildirim gönder ile bize doğrudan e-posta gönderebilirsiniz."
+          ]
+        },
+        {
+          "title": "Düzeltmeler",
+          "items": [
+            "Bir görevin gözden kaçabildiği bir durum düzeltildi.",
+            "Resmî tatilleri atla açıkken Apple Watch hatırlatmaları artık daha ileri tarihlere kadar uzanıyor."
+          ]
+        }
+      ]
+    },
+    "1.4.4": {
+      "groups": [
+        {
+          "title": "Görevler",
+          "items": [
+            "Artık görevleri düzenleyip silebilirsiniz: bir görevin yanındaki kaleme dokunun veya göreve basılı tutun.",
+            "Anımsatıcılar'daki görevler de onlarla birlikte değişir veya silinir. Takvim'e daha önce eklenmiş etkinlikler kendiliğinden değişmez."
+          ]
+        },
+        {
+          "title": "Toplantı notları",
+          "items": [
+            "Sildiğiniz toplantı notları artık geri gelmiyor.",
+            "Bir toplantıda söylenenleri değiştirdiğinizde, artık uyuşmayan eski notlar tutulmaz."
+          ]
+        }
+      ]
+    },
     "1.4.3": {
       "title": "Ücretsiz indirin: önce deneyin, sonra bir kez açın",
       "lead": "0.2.32'den sonra App Store'a çıkan ilk sürüm; aşağıda 0.2.33'ten 1.4.2'ye kadar olan her şeyi içerir.",
@@ -370,7 +439,6 @@
             "DayRecall ücretsiz indirilir. Her özelliği 3 gün deneyin, sonra tek bir satın almayla kilidini açın. Abonelik yok, otomatik ücret yok.",
             "‘Ücretsiz 3 günlük denemeyi başlat’a dokunup Apple onaylayınca deneme başlar ve 72 saat kesintisiz sürer. Yeniden yüklemek, yeni bir telefon kullanmak ya da satın almaları geri yüklemek denemeyi yeniden başlatmaz.",
             "Tek bir satın alma, DayRecall'ın kilidini iPhone ve Apple Watch'ta açar.",
-            "DayRecall'ı 7 Kasım 2026 (UTC) tarihinden önce edindiyseniz, ücretli ya da ücretsiz, tamamen açıktır: deneme yok, ödenecek bir şey yok.",
             "Denemeden sonra yeni kayıtlar, ses içe aktarmaları ve yeni yapay zekâ işleri kilit açmayı gerektirir. Zaten kaydettikleriniz görüntülenebilir, aranabilir, dışa aktarılabilir ve silinebilir; saatinizde zaten bekleyen kayıtlar yine gelir ve metne dönüşür."
           ]
         },

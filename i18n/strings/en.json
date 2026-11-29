@@ -56,6 +56,7 @@
   "devices_06": "Both together</h3><p>One timeline for the day. What both heard shows once, and if the watch stops, your iPhone can take over.",
   "devices_07": "It starts with Apple Watch and iPhone: every device that listens adds to one memory.",
   "devices_08": "With the iPhone away, the watch keeps listening and holds three clips; when the iPhone is back at 11:00, the clips move over and appear as text.",
+  "devices_09": "In development</span></h3><p>The Mac app is still being built and isn’t out yet.",
   "battery_01": "Battery",
   "battery_02": "Listens all day. Barely touches the battery.",
   "battery_03": "A workday from 9:00 to 18:00: the conversations light up along the day, and the battery that listening uses grows to only about 8%.",
@@ -74,11 +75,11 @@
   "battery_16": "Based on internal testing by DayRecall on iPhone 17 Pro Max, October 2026. Processing time varies by model and use.",
   "voices_01": "Voices",
   "voices_02": "Knows your voice. Tells everyone else apart.",
-  "voices_03": "Read five short cards once, about a minute, and everything you say is marked <span class=\"tag-me\">Me</span>. Everyone else in the conversation gets a number of their own, <span class=\"tag-other\">Other 1</span>, <span class=\"tag-other\">Other 2</span> and on, so your promises and the ones made to you never get mixed up.",
+  "voices_03": "Read five short cards once, about a minute, and everything you say is marked <span class=\"tag-me\">Me</span>. Add up to 4 people you often talk with, and their lines carry their names. Everyone else in the conversation gets a number of their own, <span class=\"tag-other\">Other 1</span>, <span class=\"tag-other\">Other 2</span> and on, so your promises and the ones made to you never get mixed up.",
   "voices_04": "Several speakers in one conversation, each told apart",
   "voices_05": "To-dos know whose promise it was",
   "voices_06": "Speaker recognition for an hour of talk in 4.4 seconds",
-  "voices_07": "Your voiceprint stays on your iPhone. Other voices are never stored.",
+  "voices_07": "Voiceprints stay on your iPhone. Someone else’s is saved only if you add them, after confirming they agree.",
   "voices_08": "Optional and off by default. Speed based on internal testing on iPhone 17 Pro Max.",
   "voices_09": "Four lines of a meeting are heard one by one and marked Me, Other 1, Other 2 and Me; the three voices gather at the top.",
   "languages_01": "Languages",
@@ -215,7 +216,7 @@
         },
         {
           "q": "How does DayRecall tell voices apart?",
-          "a": "Turn on <strong>Mark who is speaking</strong> and read five short cards aloud, about a minute. From then on, your lines are marked Me, and everyone else in a conversation gets a number: Other 1, Other 2 and so on. Your voiceprint stays on your iPhone, and no one else’s is kept. The feature is optional and off by default."
+          "a": "Turn on <strong>Mark who is speaking</strong> and read five short cards aloud, about a minute. From then on, your lines are marked Me. In <strong>My voice</strong> you can also add up to 4 people you often talk with: ask them first, then each reads the cards aloud on your iPhone, and their lines in new recordings carry their names. Everyone else in a conversation gets a number: Other 1, Other 2 and so on. Your voiceprint and theirs stay on your iPhone, and no voiceprint is kept for anyone you haven’t added. The feature is optional and off by default."
         },
         {
           "q": "Can I hand a day to my own AI app?",
@@ -245,7 +246,7 @@
       "items": [
         {
           "q": "Does anything leave my iPhone?",
-          "a": "With your own API selected and sharing allowed, new transcripts are sent automatically in batches to find to-dos, even when you are not asking questions. Write it here sends the selected day’s conversations to that service for a recap, including recorded places if present and Health labels and values only if you choose to add them. Questions send the question and matching excerpts; the question may first be sent alone to help search. Audio and your voiceprint are never sent to the API. You can also share a day with an AI app. Apple Maps and backups have their own data flows, explained in the Privacy Policy."
+          "a": "With your own API selected and sharing allowed, new transcripts are sent automatically in batches to find to-dos, even when you are not asking questions. Write it here sends the selected day’s conversations to that service for a recap, including recorded places if present and Health labels and values only if you choose to add them. Questions send the question and matching excerpts; the question may first be sent alone to help search. Audio and voiceprints are never sent to the API. If you have added people you talk with, their names, and their relationship to you and your note if you set them, can go with the text. With <strong>Tell the AI who they are</strong> turned off, their lines are labelled Other A, Other B and so on instead; a name that was said aloud stays in the text. You can also share a day with an AI app; that file includes their names, relationship and note whatever the switch says. Apple Maps and backups have their own data flows, explained in the Privacy Policy."
         },
         {
           "q": "Does DayRecall read my Health data?",
@@ -257,7 +258,7 @@
         },
         {
           "q": "How do I delete my data?",
-          "a": "Delete a recording, with its text and to-dos, from its page, or everything with <strong>Settings › Privacy › Delete all memories</strong>. <strong>Delete my voice</strong> removes your voiceprint. Deleting the app removes what it stored on your devices; copies in earlier backups stay until those backups are replaced."
+          "a": "Delete a recording, with its text and to-dos, from its page, or all memories with <strong>Settings › Privacy › Delete all memories</strong>. Voiceprints are separate: <strong>Delete my voice</strong> removes yours and those of the people you added, and you can remove one person in <strong>My voice</strong>. Deleting the app removes what it stored on your devices; copies in earlier backups stay until those backups are replaced."
         },
         {
           "q": "Do I need to tell people DayRecall is listening?",
@@ -270,7 +271,7 @@
       "items": [
         {
           "q": "How does the Mac app work with iPhone and Apple Watch?",
-          "a": "Mac can record an in-person meeting or your microphone and a selected meeting app. Automatic transcription requires a supported Mac with macOS 26 or later. Pair your own iPhone to share saved text, meeting notes, titles, task updates and device status over an encrypted local network; keep both apps open. Audio assistance is enabled separately, and iCloud sharing is optional. Mac audio is removed after its transcript is saved; failed transcription keeps audio for retry."
+          "a": "The Mac app is in development and isn’t released yet. Here is what it is being built to do. Mac can record an in-person meeting or your microphone and a selected meeting app. Automatic transcription requires a supported Mac with macOS 26 or later. Pair your own iPhone to share saved text, meeting notes, titles, task updates and device status over an encrypted local network; keep both apps open. Audio assistance is enabled separately, and iCloud sharing is optional. Mac audio is removed after its transcript is saved; failed transcription keeps audio for retry."
         },
         {
           "q": "How can I back up my library?",
@@ -291,7 +292,7 @@
         },
         {
           "q": "How much does DayRecall cost?",
-          "a": "DayRecall is free to download from the App Store. Try everything free for 3 days, then unlock it with one in-app purchase; the App Store shows the price for your country before you buy. Every future update is included: there is no subscription and nothing renews. If you got DayRecall before November 7, 2026 (UTC), it is already fully unlocked."
+          "a": "DayRecall is free to download from the App Store. Try everything free for 3 days, then unlock it with one in-app purchase; the App Store shows the price for your country before you buy. Every future update is included, and so is the Mac app, which is still in development: there is no second purchase for it. There is no subscription and nothing renews."
         },
         {
           "q": "Is DayRecall still being worked on?",
@@ -299,7 +300,7 @@
         },
         {
           "q": "How do I get help?",
-          "a": "Write to support@dayrecall.com and tell us when it happened and on which device. A log helps most: <strong>Settings › Developer options › Logs › Share log</strong>."
+          "a": "Write to support@dayrecall.com and tell us when it happened and on which device. A log helps most: <strong>Settings › Help › Logs › Share log</strong>."
         }
       ]
     }
@@ -328,7 +329,7 @@
         "name": "Mac",
         "tag": "Optional · Beta",
         "software": "<span class=\"nw\">macOS 15</span> <span class=\"nw\">or later</span>",
-        "details": "Automatic transcription needs a supported Mac with macOS&nbsp;26 or later. Pairs with your iPhone over an encrypted local network."
+        "details": "In development, not released yet. Automatic transcription needs a supported Mac with macOS&nbsp;26 or later. Pairs with your iPhone over an encrypted local network."
       }
     ],
     "note": "To-dos, recaps and answers use the model on your iPhone, which needs Apple Intelligence, or your own API, which doesn’t."
@@ -363,6 +364,74 @@
   "updates_latest_review": "In App Store review: {title}",
   "updates_follow_text": "We post news on TikTok, X and Instagram. For help or feedback, email <a href=\"mailto:support@dayrecall.com\">support@dayrecall.com</a>: that’s where we reply.",
   "updates": {
+    "1.4.6": {
+      "groups": [
+        {
+          "title": "Trial",
+          "items": [
+            "The 3-day trial is now followed by a wrap-up day: nothing new is recorded, but you can still get to-dos and daily recaps for what you recorded during the trial."
+          ]
+        },
+        {
+          "title": "Fixes",
+          "items": [
+            "Fixed: on iOS 27, finding to-dos could get stuck and leave later recordings waiting.",
+            "Pull to refresh on Today and To-dos no longer keeps spinning.",
+            "Fixed a few display problems: the Terms and Privacy sheet, the line being played in light mode, and listening hours in Settings."
+          ]
+        },
+        {
+          "title": "Improvements",
+          "items": [
+            "A lot waiting to be translated? Do just the last 3 days first, and translate older lines later from the translation settings.",
+            "Older to-dos show the date they were heard.",
+            "Translated a few texts that always appeared in English."
+          ]
+        }
+      ]
+    },
+    "1.4.5": {
+      "groups": [
+        {
+          "title": "Trial",
+          "items": [
+            "You can start the trial even before speech-to-text or AI is ready; the page tells you what to set up.",
+            "The trial goes by date: you get 3 days, plus the rest of the day you start."
+          ]
+        },
+        {
+          "title": "Feedback",
+          "items": [
+            "New in Settings > Help: Send feedback, to email us directly."
+          ]
+        },
+        {
+          "title": "Fixes",
+          "items": [
+            "Fixed a case where a to-do could be missed.",
+            "With holidays skipped, Apple Watch reminders now reach further ahead."
+          ]
+        }
+      ]
+    },
+    "1.4.4": {
+      "groups": [
+        {
+          "title": "To-dos",
+          "items": [
+            "You can now edit and delete to-dos: tap the pencil beside one, or touch and hold it.",
+            "To-dos in Reminders change or go with them. Events already added to Calendar don’t change by themselves."
+          ]
+        },
+        {
+          "title": "Meeting notes",
+          "items": [
+            "Meeting notes you deleted no longer come back.",
+            "After you change what was said in a meeting, old notes that no longer match aren’t kept."
+          ]
+        }
+      ]
+    },
     "1.4.3": {
       "title": "Free to download: try it, then unlock it once",
       "lead": "The first App Store version since 0.2.32, with everything from 0.2.33 to 1.4.2 below.",
@@ -373,7 +442,6 @@
             "Free to download. Start with a 3-day trial of everything, then unlock DayRecall with one purchase. No subscription, no automatic charge.",
             "The trial starts when you tap “Start free 3-day trial” and Apple confirms it, and runs for 72 hours in a row. Reinstalling, a new phone or restoring purchases doesn’t restart it.",
             "One purchase unlocks DayRecall on iPhone and Apple Watch.",
-            "If you got DayRecall before November 7 (UTC), as a paid or a free download, it is fully unlocked for you: no trial, nothing more to pay.",
             "After the trial, new recordings, audio imports and new AI tasks need the unlock. What you have already captured stays yours to view, search, export and delete, and recordings already on your watch still arrive and turn into text."
           ]
         },
