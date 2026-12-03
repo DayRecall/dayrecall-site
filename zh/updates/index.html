@@ -97,15 +97,67 @@
       <p class="kicker">更新动态</p>
       <h1><span class="nw">每一次更新，</span><span class="nw">都写在这里。</span></h1>
       <p class="lead">在 <a href="https://apps.apple.com/app/id6824073384">App Store</a> 下载 DayRecall。每个新版本都先在 TestFlight 内测；这里按时间倒序，写着每个版本改了什么。一次买断，以后的更新都包含在内。</p>
-      <p class="meta">2026年10月18日以来，共发布 26 个版本</p>
+      <p class="meta">2026年10月18日以来，共发布 29 个版本</p>
     </div>
   </section>
 
   <section class="doc releases-doc">
     <div class="wrap">
       <div class="qa releases">
-        <details id="v1-4-6" open>
-          <summary><span class="rel-head"><span class="rel-meta"><time datetime="2026-11-29">2026年11月29日</time><span class="rel-tag">App Store 审核中</span></span><span class="rel-title">1.4.6</span></span></summary>
+        <details id="v1-4-9" open>
+          <summary><span class="rel-head"><span class="rel-meta"><time datetime="2026-12-03">2026年12月3日</time><span class="rel-tag">App Store 审核中</span></span><span class="rel-title">1.4.9</span></span></summary>
+          <div class="rel-group">
+            <h3>修复</h3>
+            <ul class="rel-items">
+              <li>修复重装 DayRecall 或换了新 iPhone 后，购买记录还没同步过来，买过的人却被引去开始试用、录不了音的问题。现在 App 会先再查一会儿你的购买记录，购买页最上面就是“恢复购买”，点完会告诉你 App Store 找到了什么。</li>
+              <li>修复手表和 iPhone 显示的时长对不上（比如手表 1 小时、今天页 29 分钟），容易让人以为录音丢了的问题。现在手表写“今天录下”多少，今天页是其中的人声，设置 › 设备里两个数都列出来，点 i 能看到差在哪：每段话前后会多留几秒，免得把话截断。</li>
+              <li>修复手表 App 需要更新时，提示太简略、照着做也找不到手表上 App Store 的问题：现在点开会一步步列出几种更新方法。</li>
+              <li>修复刚打开 App 就离开时，转写可能停在半路、要等回到 App 才继续的问题。</li>
+              <li>修复点了“今天不录”后，手表仍可能自己开始录音的问题（比如之前在 iPhone 上点过“在手表上开始”）。</li>
+              <li>修复少数情况下，刚买断时手表反而停止录音的问题。</li>
+            </ul>
+          </div>
+        </details>
+        <details id="v1-4-8">
+          <summary><span class="rel-head"><span class="rel-meta"><time datetime="2026-12-02">2026年12月2日</time><span class="rel-tag">内测版</span></span><span class="rel-title">1.4.8</span></span></summary>
+          <div class="rel-group">
+            <h3>改进</h3>
+            <ul class="rel-items">
+              <li>同步时可以离开 App：在“今天”或录音库下拉刷新后离开，系统会显示“正在转写今天的录音”和进度，转写接着做，也可以在那里停止。</li>
+              <li>夜里充电时，系统可以把白天没转完的录音转完，第二天打开就是文字（需要开着“后台 App 刷新”）。</li>
+              <li>标注说话人更快：App 开着时改用 iPhone 的图形处理器来算；App 在后台时也照样标，不会有录音漏标。</li>
+            </ul>
+          </div>
+          <div class="rel-group">
+            <h3>修复</h3>
+            <ul class="rel-items">
+              <li>修复在 App Store 兑换过代码、或在别的设备上买过的人，App 里仍显示试用、也没说该怎么办的问题：“恢复购买”上方加了说明，点“恢复购买”就能把购买取回来。</li>
+              <li>修复 iPhone 暂时读不到购买记录时（比如刚重装），手表停掉正在录的音的问题。</li>
+              <li>修复刚解锁时，手表上点的开始被拒、要再点一次的问题：现在 iPhone 确认后会自动开始，会议也保留原来的语言。</li>
+              <li>修复转写完成后，同步和复盘提醒要过一会儿才更新的问题。</li>
+            </ul>
+          </div>
+        </details>
+        <details id="v1-4-7">
+          <summary><span class="rel-head"><span class="rel-meta"><time datetime="2026-12-02">2026年12月2日</time><span class="rel-tag">内测版</span></span><span class="rel-title">1.4.7</span></span></summary>
+          <div class="rel-group">
+            <h3>改进</h3>
+            <ul class="rel-items">
+              <li>“我自己的 API”单独成一页，并按更多主流 AI 服务商各自的格式来连接。</li>
+              <li>iPhone 和手表的版本不一致时，会提示你更新另一边。</li>
+            </ul>
+          </div>
+          <div class="rel-group">
+            <h3>修复</h3>
+            <ul class="rel-items">
+              <li>修复 App 在后台转写时，系统给的时间用完后被结束、转了一半的要从头再来的问题。</li>
+              <li>修复手表有时提示无法确认购买、不让录音的问题，手表现在跟着 iPhone 走。</li>
+              <li>修复 iPhone 录音在后台停下时，最后一段可能丢失的问题。</li>
+            </ul>
+          </div>
+        </details>
+        <details id="v1-4-6">
+          <summary><span class="rel-head"><span class="rel-meta"><time datetime="2026-11-30">2026年11月30日</time><span class="rel-tag">App Store</span></span><span class="rel-title">1.4.6</span></span></summary>
           <div class="rel-group">
             <h3>试用</h3>
             <ul class="rel-items">

@@ -97,15 +97,67 @@
       <p class="kicker">Novità</p>
       <h1>Ogni aggiornamento, nero su bianco.</h1>
       <p class="lead">Scarica DayRecall dall’<a href="https://apps.apple.com/app/id6824073384">App Store</a>. Ogni nuova versione viene prima testata in beta su TestFlight; ecco cosa è cambiato in ciascuna, dalla più recente. Sbloccala una volta sola, e ogni aggiornamento futuro è incluso.</p>
-      <p class="meta">26 versioni dal 18 ottobre 2026</p>
+      <p class="meta">29 versioni dal 18 ottobre 2026</p>
     </div>
   </section>
 
   <section class="doc releases-doc">
     <div class="wrap">
       <div class="qa releases">
-        <details id="v1-4-6" open>
-          <summary><span class="rel-head"><span class="rel-meta"><time datetime="2026-11-29">29 novembre 2026</time><span class="rel-tag">In revisione su App Store</span></span><span class="rel-title">1.4.6</span></span></summary>
+        <details id="v1-4-9" open>
+          <summary><span class="rel-head"><span class="rel-meta"><time datetime="2026-12-03">3 dicembre 2026</time><span class="rel-tag">In revisione su App Store</span></span><span class="rel-title">1.4.9</span></span></summary>
+          <div class="rel-group">
+            <h3>Fixes</h3>
+            <ul class="rel-items">
+              <li>Fixed: after reinstalling DayRecall or moving to a new iPhone, someone who had bought it could be offered the free trial and turned away from recording, because the purchase hadn't come through yet. The app now looks for your purchase again first, Restore Purchases is at the top of the purchase page, and it tells you what the App Store found.</li>
+              <li>Fixed: the time on Apple Watch didn't match the iPhone (say, an hour on the watch and 29 minutes on Today), which could look like recordings were missing. The watch now says how much it recorded today, Today shows how much of that was speech, and Settings > Devices lists both, with an i that explains the gap: a few seconds are kept around each stretch of speech, so nothing is cut off.</li>
+              <li>Fixed: when the watch app needed updating, the hint was too brief to follow. Tap it now for step-by-step ways to update.</li>
+              <li>Fixed: if you left the app right after opening it, transcription could stop partway until you came back.</li>
+              <li>Fixed: after you tapped Not today, Apple Watch could still start listening on its own, for example from a start you had asked for on the iPhone.</li>
+              <li>Fixed: in rare cases Apple Watch stopped a recording right after you bought the full unlock.</li>
+            </ul>
+          </div>
+        </details>
+        <details id="v1-4-8">
+          <summary><span class="rel-head"><span class="rel-meta"><time datetime="2026-12-02">2 dicembre 2026</time><span class="rel-tag">Beta</span></span><span class="rel-title">1.4.8</span></span></summary>
+          <div class="rel-group">
+            <h3>Improvements</h3>
+            <ul class="rel-items">
+              <li>You can leave the app while it syncs: pull to refresh on Today or Library, then leave. iOS shows "Transcribing today's recordings" with its progress, the work goes on, and you can stop it there.</li>
+              <li>Overnight on the charger, iOS can finish transcribing what is left from the day, so it is text by morning (with Background App Refresh on).</li>
+              <li>Marking who is speaking is faster: with the app open it runs on the iPhone's graphics processor, and when the app is in the background it still gets done, so no recording is left unmarked.</li>
+            </ul>
+          </div>
+          <div class="rel-group">
+            <h3>Fixes</h3>
+            <ul class="rel-items">
+              <li>Fixed: after redeeming a code in the App Store or buying on another device, the app could still show the trial, with nothing saying what to do. A note above Restore Purchases now explains it, and tapping Restore Purchases brings the purchase in.</li>
+              <li>Fixed: Apple Watch could stop a recording while the iPhone couldn't read your purchase yet, for example just after reinstalling.</li>
+              <li>Fixed: a start on Apple Watch turned away just before your unlock came through had to be tapped again. It now starts once the iPhone confirms, and a meeting keeps its language.</li>
+              <li>Fixed: sync and recap reminders could take a while to update after transcription finished.</li>
+            </ul>
+          </div>
+        </details>
+        <details id="v1-4-7">
+          <summary><span class="rel-head"><span class="rel-meta"><time datetime="2026-12-02">2 dicembre 2026</time><span class="rel-tag">Beta</span></span><span class="rel-title">1.4.7</span></span></summary>
+          <div class="rel-group">
+            <h3>Improvements</h3>
+            <ul class="rel-items">
+              <li>My own API has its own page, and connects to more of the main AI providers in each one's own format.</li>
+              <li>If your iPhone and Apple Watch run different versions, each tells you to update the other.</li>
+            </ul>
+          </div>
+          <div class="rel-group">
+            <h3>Fixes</h3>
+            <ul class="rel-items">
+              <li>Fixed: when iOS's background time ran out during transcription, the app could be stopped and have to start the work over.</li>
+              <li>Fixed: Apple Watch sometimes said it couldn't confirm your purchase and wouldn't record. It now goes by your iPhone.</li>
+              <li>Fixed: when an iPhone recording stopped in the background, its last part could be lost.</li>
+            </ul>
+          </div>
+        </details>
+        <details id="v1-4-6">
+          <summary><span class="rel-head"><span class="rel-meta"><time datetime="2026-11-30">30 novembre 2026</time><span class="rel-tag">App Store</span></span><span class="rel-title">1.4.6</span></span></summary>
           <div class="rel-group">
             <h3>Prova</h3>
             <ul class="rel-items">

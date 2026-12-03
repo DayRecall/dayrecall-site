@@ -1,5 +1,8 @@
 [
-  {"id": "1.4.6", "versions": ["1.4.6"], "date": "2026-11-29", "channel": "review"},
+  {"id": "1.4.9", "versions": ["1.4.9"], "date": "2026-12-03", "channel": "review"},
+  {"id": "1.4.8", "versions": ["1.4.8"], "date": "2026-12-02", "channel": "beta"},
+  {"id": "1.4.7", "versions": ["1.4.7"], "date": "2026-12-02", "channel": "beta"},
+  {"id": "1.4.6", "versions": ["1.4.6"], "date": "2026-11-30", "channel": "appstore"},
   {"id": "1.4.5", "versions": ["1.4.5"], "date": "2026-11-29", "channel": "beta"},
   {"id": "1.4.4", "versions": ["1.4.4"], "date": "2026-11-28", "channel": "beta"},
   {"id": "1.4.3", "versions": ["1.4.3"], "date": "2026-11-06", "channel": "appstore"},

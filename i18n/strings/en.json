@@ -364,6 +364,61 @@
   "updates_latest_review": "In App Store review: {title}",
   "updates_follow_text": "We post news on TikTok, X and Instagram. For help or feedback, email <a href=\"mailto:support@dayrecall.com\">support@dayrecall.com</a>: that’s where we reply.",
   "updates": {
+    "1.4.9": {
+      "groups": [
+        {
+          "title": "Fixes",
+          "items": [
+            "Fixed: after reinstalling DayRecall or moving to a new iPhone, someone who had bought it could be offered the free trial and turned away from recording, because the purchase hadn't come through yet. The app now looks for your purchase again first, Restore Purchases is at the top of the purchase page, and it tells you what the App Store found.",
+            "Fixed: the time on Apple Watch didn't match the iPhone (say, an hour on the watch and 29 minutes on Today), which could look like recordings were missing. The watch now says how much it recorded today, Today shows how much of that was speech, and Settings > Devices lists both, with an i that explains the gap: a few seconds are kept around each stretch of speech, so nothing is cut off.",
+            "Fixed: when the watch app needed updating, the hint was too brief to follow. Tap it now for step-by-step ways to update.",
+            "Fixed: if you left the app right after opening it, transcription could stop partway until you came back.",
+            "Fixed: after you tapped Not today, Apple Watch could still start listening on its own, for example from a start you had asked for on the iPhone.",
+            "Fixed: in rare cases Apple Watch stopped a recording right after you bought the full unlock."
+          ]
+        }
+      ]
+    },
+    "1.4.8": {
+      "groups": [
+        {
+          "title": "Improvements",
+          "items": [
+            "You can leave the app while it syncs: pull to refresh on Today or Library, then leave. iOS shows \"Transcribing today's recordings\" with its progress, the work goes on, and you can stop it there.",
+            "Overnight on the charger, iOS can finish transcribing what is left from the day, so it is text by morning (with Background App Refresh on).",
+            "Marking who is speaking is faster: with the app open it runs on the iPhone's graphics processor, and when the app is in the background it still gets done, so no recording is left unmarked."
+          ]
+        },
+        {
+          "title": "Fixes",
+          "items": [
+            "Fixed: after redeeming a code in the App Store or buying on another device, the app could still show the trial, with nothing saying what to do. A note above Restore Purchases now explains it, and tapping Restore Purchases brings the purchase in.",
+            "Fixed: Apple Watch could stop a recording while the iPhone couldn't read your purchase yet, for example just after reinstalling.",
+            "Fixed: a start on Apple Watch turned away just before your unlock came through had to be tapped again. It now starts once the iPhone confirms, and a meeting keeps its language.",
+            "Fixed: sync and recap reminders could take a while to update after transcription finished."
+          ]
+        }
+      ]
+    },
+    "1.4.7": {
+      "groups": [
+        {
+          "title": "Improvements",
+          "items": [
+            "My own API has its own page, and connects to more of the main AI providers in each one's own format.",
+            "If your iPhone and Apple Watch run different versions, each tells you to update the other."
+          ]
+        },
+        {
+          "title": "Fixes",
+          "items": [
+            "Fixed: when iOS's background time ran out during transcription, the app could be stopped and have to start the work over.",
+            "Fixed: Apple Watch sometimes said it couldn't confirm your purchase and wouldn't record. It now goes by your iPhone.",
+            "Fixed: when an iPhone recording stopped in the background, its last part could be lost."
+          ]
+        }
+      ]
+    },
     "1.4.6": {
       "groups": [
         {
